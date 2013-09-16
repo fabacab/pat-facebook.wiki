@@ -30,7 +30,8 @@ CREATE TABLE incidents (
 CREATE TABLE user_preferences (
   fbid                      BIGINT NOT NULL PRIMARY KEY,
   notify_on_same_reportee   BOOLEAN NOT NULL DEFAULT TRUE,
-  notify_on_friend_reported BOOLEAN NOT NULL DEFAULT TRUE
+  notify_on_friend_reported BOOLEAN NOT NULL DEFAULT TRUE,
+  user_timezone_name        VARCHAR(50) NOT NULL DEFAULT 'UTC'
 );
 </pre>
 1. Set a `DATABASE_URL` environment variable accessible your Web server to a connection string for your new PostgreSQL database. For instance, if you're using Apache:
