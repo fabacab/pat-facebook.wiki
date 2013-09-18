@@ -15,3 +15,12 @@ You do not need to share anything about yourself in order to use PAT-Facebook. H
 
 ###<a id="howinfo"></a>How to contribute information
 
+[TK - Screenshot: Dashboard, highlight Share a Story button]
+
+The first screen you will see when you log into PAT-Facebook is the Dashboard. Almost every feature of PAT-Facebook can be accessed directly from the Dashboard. Clicking the "Share a story" button in the middle of the page will take you to a form where you can share information about any Facebook user. You can reach this same form from anywhere else in the app by using the navigation bar at the bottom of your screen.
+
+[TK - Screenshot: Share a story form, this story is about...]
+
+First, you'll need to tag the user that you are sharing information about. The person you tag receives **no notification** that you have mentioned them on PAT-Facebook. Only other users of PAT-Facebook will be able to see what you share. [TK - What if the subject of your story is using PAT-FB?] 
+
+You can search for users by their name or Facebook user ID. 
