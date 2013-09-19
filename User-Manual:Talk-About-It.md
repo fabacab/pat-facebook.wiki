@@ -3,13 +3,13 @@
 
 This page explains how to contribute information to the Predator Alert Tool for Facebook about predatory or sexually abusive behavior that has occurred within your social network. 
 
-* [Why share a story?](#why)
+* [Why share your story?](#why)
 * [How to contribute information](#howinfo)
 * What information to include
 * Privacy settings
 * Saving a local copy of your story
 
-###<a id="why"></a>Why share a story?
+###<a id="why"></a>Why share your story?
 
 You do not need to share anything about yourself in order to use PAT-Facebook. However, personal stories shared by survivors of rape and assault are at the center of the fight against sexual violence. They are also the core of what makes the Predator Alert Tool for Facebook work. These stories are never easy to tell, but the more survivors who are able to break the silence about their own experiences, the stronger our community responses to sexual violence can become.  
 
@@ -21,6 +21,6 @@ The first screen you will see when you log into PAT-Facebook is the Dashboard. A
 
 [TK - Screenshot: Share a story form, this story is about...]
 
-First, you'll need to tag the user that you are sharing information about. The person you tag receives **no notification** that you have mentioned them on PAT-Facebook. Only other users of PAT-Facebook will be able to see what you share. [TK - What if the subject of your story is using PAT-FB?] 
+First, you'll need to select the user that you are sharing information about. You can search for users by their name or Facebook user ID. A user ID can be particularly helpful if you are searching for a user who has a very common name. Find their user ID by copying the URL at the top of their profile page and plugging it into this site: [Find Your Facebook ID](http://findmyfacebookid.com/)
 
-You can search for users by their name or Facebook user ID. 
+The person you select will **not** be notified through any normal Facebook channel that you have mentioned them on PAT-Facebook. Only other users of PAT-Facebook will be able to see what you share. However, if the person you select is also using PAT-Facebook, they may receive a notification that you have shared information about them.  
