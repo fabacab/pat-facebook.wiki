@@ -7,7 +7,7 @@ This page explains how to contribute information to the Predator Alert Tool for 
 * [How to contribute information](#howinfo)
     + [Select a user](#select)
     + [What happened](#whathappened)
-    + TK-Title/keyword field(#title)
+    + [Short description](#short)
 * Privacy settings
 * Saving a local copy of your story
 
@@ -33,6 +33,11 @@ The person you select will **not** be notified through any normal Facebook chann
 
 [TK - Screenshot: What happened field]
 
-Use this field to talk about your experience with this person. (It's also okay to provide information about bad experiences your friends have had with this person.[TK-link to FAQ]) Include as many or as few details as you feel comfortable sharing. The purpose of this field is to 
+Use this field to talk about your experience with this person. (It's also okay to provide information about bad experiences your friends have had with this person.[TK-link to FAQ]) Include any information you think might be helpful to other survivors. 
 
-You might describe the situation, including where and when it happened, specific things the person said to you, whether anyone else was there, and any other details you want. You can talk about your feelings in the moment or afterwards. If this person violated your consent more than once or on an ongoing 
+You might describe the situation, including where and when it happened, specific things the person said to you, or whether anyone else was there. You can talk about your feelings in the moment or afterwards. Was this a one-time incident, something that happened multiple times, or an ongoing situation? It's okay if you don't remember everything exactly or you are not one hundred percent sure about what happened. Share as many or as few details as you feel comfortable with. Please do keep in mind that even if you submit anonymously, details you share here could be used to identify you. Put your own safety first. 
+
+<a id="short"></a>**Short description**
+[TK - Screenshot: In as few words as possible...]
+
+Enter a few words or a brief sentence that will be used to describe your statement when it shows up in a search. 
