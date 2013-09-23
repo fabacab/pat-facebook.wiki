@@ -23,7 +23,7 @@ Optionally, you can download and install the Predator Alet Tool for Facebook bro
 1. If you haven't yet done so, install a Userscript manager.
     1. If you use [Mozilla Firefox](http://getfirefox.com/), install [Greasemonkey](https://addons.mozilla.org/en-US/firefox/addon/greasemonkey/).
     1. If you use [Google Chrome](https://chrome.google.com/), install [Tampermonkey](https://chrome.google.com/webstore/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo).
-1. [Download the PGPs-FB viewer by clicking here](http://userscripts.org/scripts/source/177700.user.js).
+1. [Download the PAT-FB viewer by clicking here](https://userscripts.org/scripts/source/177813.user.js).
 1. Go back to [Facebook.com](https://www.facebook.com/). :)
 
 ## User manual, documentation, and frequently asked questions
