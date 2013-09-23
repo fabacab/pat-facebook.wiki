@@ -7,7 +7,7 @@ Welcome to the Predator Alert Tool for Facebook wiki!
 # User manual
 
 * [Talk About It](https://github.com/meitar/pat-facebook/wiki/User-Manual:Talk-About-It) - How to share your story
-* [Decide Who Knows](TK) - Understanding PAT-Facebook's privacy settings
+* [Decide Who Knows](https://github.com/meitar/pat-facebook/wiki/User-Manual:Decide-Who-Knows) - Understanding PAT-Facebook's privacy settings
 * [Get Support](TK) - Connecting with other survivors through PAT-Facebook
 * [Hear About It](TK) - Staying informed about predatory behavior within your social network
 
