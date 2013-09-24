@@ -36,7 +36,7 @@ Before submitting your statement, indicate your visibility settings. You can con
 1. You can decide who has access to view your statement.
 2. You can choose whether or not display your identity as the author.
 
-Once you have shared your statement, its visibility settings can not be changed. For a more detailed understanding of PAT-Facebook's visibility settings, see: [TK-Visibility Page]
+Once you have shared your statement, its visibility settings can not be changed. For a more detailed understanding of PAT-Facebook's visibility settings, see [User Manual:Decide Who Knows](https://github.com/meitar/pat-facebook/wiki/User-Manual:Decide-Who-Knows).
 
 ## Saving your statements
 
