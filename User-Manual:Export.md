@@ -2,7 +2,7 @@ This page describes how to make and keep a backup copy of information you share 
 
 ## Downloading your statements
 
-To download a copy information you shared, go to the Search page—you can get there from the Dashboard or by clicking "Search" in the navigation bar at the bottom of any page—and click the "[Download info I shared](https://apps.facebook.com/predator-alert-tool/reports.php?action=export&header)" link above the search field. This will automatically download a text file of everything you've written in PAT-FB to your computer.
+To download a copy of information you shared, go to the Search page—you can get there from the Dashboard or by clicking "Search" in the navigation bar at the bottom of any page—and click the "[Download info I shared](https://apps.facebook.com/predator-alert-tool/reports.php?action=export&header)" link above the search field. This will automatically download a text file of everything you've written in PAT-FB to your computer.
 
 ### Downloaded statements file format and data
 
