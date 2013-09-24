@@ -22,7 +22,7 @@ When sharing some information with PAT-FB, you can choose who gets to see it.
 
 Only public statements are visible to everyone, but not all statements are public. This means there may be statements about people you've looked for information about that you can not see. Only statements you have permission to view show up in your Dashboard and search result lists.
 
-Statement setting is independent of your identity visibility; even if someone can see your statement, they still may not be able to learn that you are its author.
+Statement visibility is independent from identity visibility; even if someone can see your statement, they still may not be able to learn that you are its author.
 
 ### Public
 
