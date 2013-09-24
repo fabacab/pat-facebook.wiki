@@ -8,6 +8,10 @@ You can share information about any person who has a Facebook page. This include
 
 Yes. You can share any information you want to using PAT-Facebook. This includes stories about things that have happened to friends of yours as well as to yourself. If you don't feel comfortable posting information from your own account but a friend is willing to post it for you, that is totally okay. If you heard something sketchy about a situation but don't know all the details, it's okay to post as much as you know. PAT-Facebook is here for *you*. Use it to share whatever information *you* feel will be most helpful to other people in your social network. 
 
+## Can I submit information about something that happened online?
+
+Yes. Again, you can share *any information you want to* using PAT-Facebook. For instance, if you're getting sexually aggressive hate mail such as rape threats from people whose Facebook accounts you know or can track down, you can absolutely share this information with PAT-Facebook. In such situations, it is useful to share as many technical detail and links as you have in order to provide the most thorough data trail for others to follow when they read your statement.
+
 ## Won't this tool just encourage the spread of gossip?
 
 We wouldn't call information about peoples' experience with sexual violence "gossip." That being said, don't be so down on gossip. Gossip is often devalued because it is seen as a "feminine" form of communication, but it is one of the best tools that vulnerable populations have for keeping each other safe. Gossip happens. It happens for a reason. Encouraging the spread of gossip is not a failing of PAT-Facebook. Part of PAT-Facebook's design function is to lend technological power and visibility to the Rumor Mill. 
