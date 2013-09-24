@@ -13,7 +13,7 @@ You do not need to share anything about yourself in order to use PAT-Facebook. H
 * [Talk About It](https://github.com/meitar/pat-facebook/wiki/User-Manual:Talk-About-It) - How to share your story
 * [Decide Who Knows](https://github.com/meitar/pat-facebook/wiki/User-Manual:Decide-Who-Knows) - Understanding PAT-Facebook's privacy settings
 * [Get Support](TK) - Connecting with other survivors through PAT-Facebook
-* [Hear About It](TK) - Staying informed about predatory behavior within your social network
+* [Hear About It](https://github.com/meitar/pat-facebook/wiki/User-Manual:Hear-About-It) - Staying informed about predatory behavior within your social network
 
 # Developer documentation
 
