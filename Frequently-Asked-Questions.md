@@ -28,6 +28,17 @@ No. You must have a Facebook account to share a story. However, you do not need 
 
 Maybe. It depends on the settings the person who wrote the story chose to use.
 
+## Can I submit information about myself?
+
+Yes! You can share information about any person who has a Facebook page, *including yourself.* Some reasons you might want to submit a statement about yourself:
+
+* Because you want to take responsibility for a situation in which you violated somebody else's boundaries. This kind of openness can be a great asset to conversations about sexual violence in your community. 
+* Because you were involved in a situation in which you think you *may* have violated someone's boundaries but you're not sure and want feedback from others in your social network. Include as many or as few details as you feel comfortable sharing about the experience. 
+* Because you sometimes have trouble communicating about consent or intuiting boundaries -- perhaps because you have a history of trauma, a disability, a mental health issue, or something about your upbringing that makes these kinds of interactions challenging for you -- and you want people in your social network to be aware of this when interacting with you. 
+* Because you feel you've been misrepresented in another statement and want to tell your side of the story. 
+
+We know it can be tempting to want to "set the record straight" but please keep in mind that the purpose of PAT-Facebook is to *help survivors*. When submitting information about yourself, try to focus on information about you that you think will be helpful to survivors of sexual violence in your community. 
+
 ## Can I remove information about myself from the database?
 
 No. It is not possible to remove or edit a statement once it has been submitted to the database. There are several reasons for this. 
@@ -40,7 +51,7 @@ However, if you need to include more details, clarifications, updates, or change
 
 ## What can I do if I've been falsely accused?
 
-You can talk about it publicly, perhaps by addressing the situation on your Facebook wall. The solution to "bad speech" is not censorship but more speech. We suggest you use your words.
+You can talk about it publicly, perhaps by addressing the situation on your Facebook wall or submitting information about yourself to PAT-Facebook. The solution to "bad speech" is not censorship but more speech. We suggest you use your words.
 
 ## But what about legal consequences? I could go to jail!
 
