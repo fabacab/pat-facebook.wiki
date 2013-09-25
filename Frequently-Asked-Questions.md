@@ -31,7 +31,7 @@ Yes, you can remain anonymous to other users. However, you can not remain anonym
 
 Nevertheless, please do keep in mind that even if you submit anonymously, details you share about your experiences could be used to identify you. Put your own safety first.
 
-To learn more about Predator Alert Tool for Facebook's privacy and identity-concealing options when you share your story, please read [the user manual section on "How to contribute information"](https://github.com/meitar/pat-facebook/wiki/User-Manual:Talk-About-It#how-to-contribute-information).
+To learn more about Predator Alert Tool for Facebook's privacy and identity-concealing options when you share your story, please read the [User Manual:Decide Who Knows](./User-Manual:Decide-Who-Knows) page.
 
 ## Can I share my story if I don't have a Facebook account?
 
