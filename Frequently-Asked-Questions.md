@@ -76,9 +76,9 @@ PAT-Facebook records (i.e., "writes down and remembers") your Facebook user ID n
 
 ## How secure is my data, *really*?
 
-PAT-Facebook currently runs on and stores data on servers provided by [Heroku, Inc.](https://www.heroku.com/). We assume that employees of that company can access the information you share with PAT-Facebook. These servers are, in turn, running on hardware provided by Amazon, Inc. We therefore assume employees of *that* company can also access the information you share with PAT-Facebook. Moreover, even though we don't share your statements with Facebook, we assume that employees of Facebook may be able to make copies of information you share as you share it.
+PAT-Facebook currently runs on and stores data on servers provided by [Heroku, Inc.](https://www.heroku.com/) We assume that [employees of that company](https://www.linkedin.com/company/heroku) can access the information you share with PAT-Facebook. These servers are, in turn, running on hardware provided by [Amazon, Inc.](https://www.amazon.com/) We therefore assume [employees of *that* company](https://www.linkedin.com/company/amazon) can also access the information you share with PAT-Facebook. Moreover, even though we don't share your statements with Facebook, we assume that [employees of Facebook](https://www.linkedin.com/company/facebook) may be able to make copies of information you share as you share it.
 
-Finally, PAT-Facebook's maintainer has access to all information shared with PAT-Facebook. They go by [maymay](http://Cyberbusking.org/).
+Finally, PAT-Facebook's maintainer has access to all information shared with PAT-Facebook. They go by [maymay](http://Cyberbusking.org/). They [don't work for anyone](https://www.linkedin.com/in/meitar).
 
 If this sounds like a lot of people having access to your data, that's because it is. However, **this is how Web sites work.** Like, almost every last one of them. For instance, if you use use GMail, you should be aware that Google employees can read all your email. Same deal with AOL, Hotmail, and so on. The employees of the companies whose services you use have access to the data you share with those services.
 
