@@ -8,6 +8,8 @@ When reading a statement shared by others, PAT-FB only remarks that "Someone els
 
 If you choose "Share my identity," PAT-FB will display your name and a link to your Facebook profile when a reader asks for the identity of a statement's author.
 
+When you are submitting a statement about yourself, this is the only available option.
+
 ### Keep my identity hidden
 
 This is the default setting.
