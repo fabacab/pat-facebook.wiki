@@ -42,7 +42,7 @@ Once you have chosen a person to search for, click the "Search" button. PAT-Face
 
 In addition to periodically checking the Predator Alert Tool for Facebook's "Information from within your network" lists for new statements manually, you can automatically search for information about everyone whose posts or comments you can see on Facebook against the PAT-Facebook database in real time, as you browse Facebook.com. To do this, you need to install the Predator Alert Tool for Facebook's browser-side tool, called a "userscript."
 
-From the app Dashboard, click on "Get alerts". This will take you to the browser-side tool installation page.
+From the app Dashboard, click on the "Get alerts" button. This will take you to the browser-side tool installation page.
 
 Once installed in your device, the userscript continually scans the Facebook page you're browsing. Each time it notices a link to another Facebook user's profile, it looks up that Facebook user's Facebook ID number and sends it to the Predator Alert Tool for Facebook's servers as part of a query requesting more information about that user. (It basically just runs a search, just like you might do yourself, but it does so very, very quickly.) If it receives a response stating that PAT-Facebook has more information about this user, the userscript "red-boxes" the links to those people's profiles and offers a you link of its own to the stories it found.
 
