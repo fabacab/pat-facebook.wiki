@@ -1,5 +1,7 @@
 Before you report a new issue with the Predator Alert Tool for Facebook (PAT-FB), please check to ensure your question is not already addressed in the list below.
 
+## How is PAT-Facebook different from the other Predator Alert Tools?
+
 ## What happens when I share information about somebody?
 
 * When you submit information, your statement is permanently saved in the PAT-Facebook database, along with whatever visibility settings you selected for it. 
@@ -17,7 +19,7 @@ Yes. You can share any information you want to using PAT-Facebook. This includes
 
 ## Can I submit information about something that happened online?
 
-Yes. Again, you can share *any information you want to* using PAT-Facebook. For instance, if you're getting sexually aggressive hate mail such as rape threats from people whose Facebook accounts you know or can track down, you can absolutely share this information with PAT-Facebook. In such situations, it is useful to share as many technical detail and links as you have in order to provide the most thorough data trail for others to follow when they read your statement.
+Yes. Again, you can share *any information you want to* using PAT-Facebook. For instance, if you're getting sexually aggressive hate mail such as rape threats from people whose Facebook accounts you know or can track down, you can absolutely share this information with PAT-Facebook. In such situations, it is useful to share as many technical details and links as you have in order to provide the most thorough data trail for others to follow when they read your statement.
 
 ## Won't this tool just encourage the spread of gossip?
 
@@ -34,6 +36,8 @@ To learn more about Predator Alert Tool for Facebook's privacy and identity-conc
 ## Can I share my story if I don't have a Facebook account?
 
 No. You must have a Facebook account to share a story. However, you do not need a Facebook account to read stories that are shared publicly.
+
+## Who can see the stories I share?
 
 ## Can I see stories about myself?
 
@@ -60,10 +64,24 @@ No. It is not possible to remove or edit a statement once it has been submitted 
 
 However, if you need to include more details, clarifications, updates, or changes to information you have previously shared, you can *add* information to any statement you have submitted.
 
-## What can I do if I've been falsely accused?
+## What happens if I uninstall the app?
+
+## How secure is my data, *really*?
+
+## Is information verified in any way?
+
+No.
+
+## I'm concerned about personal vendettas, vigilante justice, malicious spam, and other ways that people might try to abuse the system.
+
+## What can I do if *I've* been falsely accused?
 
 You can talk about it publicly, perhaps by addressing the situation on your Facebook wall or submitting information about yourself to PAT-Facebook. The solution to "bad speech" is not censorship but more speech. We suggest you use your words.
 
 ## But what about legal consequences? I could go to jail!
 
 If we actually lived in the kind of world where telling your Facebook friends that someone sexually assaulted you would result in that person going to jail, there would be no need for a tool like this. 
+
+## Why should someone use PAT-Facebook instead of reporting their assault to the authorities?
+
+## I've heard that the purpose of PAT-Facebook is not to prevent rape but to interrupt rape culture. I agree that sexual violence is terrible, but I'm not sure I believe in "rape culture." What does that even mean?
