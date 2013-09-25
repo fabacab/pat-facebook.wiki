@@ -1,5 +1,12 @@
 Before you report a new issue with the Predator Alert Tool for Facebook (PAT-FB), please check to ensure your question is not already addressed in the list below.
 
+## What happens when I share information about somebody?
+
+* When you submit information, your statement is permanently saved in the PAT-Facebook database, along with whatever visibility settings you selected for it. 
+* Depending on the visibility settings you chose, a link to your statement may appear on the Dashboards of some other PAT-Facebook users (such as people on your Friends list, or other people who have shared information about the same person you did). 
+* It will also be possible for some people to find your statement in a search -- but only the people who you have approved of it being visible to. PAT-Facebook users who are not approved by you will never even be shown that your statement exists. 
+* Some of the users you approved may be running the optional PAT-Facebook Alerts userscript. Any time the person your statement is about shows up in their Facebook feeds, a red box will appear around that person's name and userpic. 
+
 ## Who can I submit information about?
 
 You can share information about any person who has a Facebook page. This includes users who have blocked you and users you have blocked. If you want to submit information about someone with a fairly common name who is not on your Friends list, we suggest looking up their [Facebook user ID](http://findmyfacebookid.com/) to make sure your statement gets attached to the correct person.
