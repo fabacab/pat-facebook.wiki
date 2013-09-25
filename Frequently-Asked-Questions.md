@@ -64,13 +64,29 @@ No. It is not possible to remove or edit a statement once it has been submitted 
 
 However, if you need to include more details, clarifications, updates, or changes to information you have previously shared, you will be able to *add* information to any statement you have submitted.
 
-## What happens if I uninstall the app?
+## What happens if I remove the app?
+
+If you [remove the app from your Facebook account](https://www.facebook.com/help/www/204306713029340/), basically nothing changes. No information you shared with PAT-Facebook is removed. Other people can still see statements you shared with them, and they will still be able to share information about you.
+
+What *will* change is that PAT-Facebook will no longer be able to send you any notifications. However, if you simply want PAT-Facebook not to send you notifications, you can disable Facebook notifications from the [PAT-Facebook preferences page](TK-LINK).
+
+## What data does PAT-Facebook keep about me when I connect the app to my Facebook profile?
+
+PAT-Facebook records (i.e., "writes down and remembers") your Facebook user ID number, and *nothing else*. While connected to your Facebook account, PAT-Facebook also has access to your friend list and the public information on your profile. You can [remove the app](https://www.facebook.com/help/www/204306713029340/) at any time.
 
 ## How secure is my data, *really*?
 
+PAT-Facebook currently runs on and stores data on servers provided by [Heroku, Inc.](https://www.heroku.com/). We assume that employees of that company can access the information you share with PAT-Facebook. These servers are, in turn, running on hardware provided by Amazon, Inc. We therefore assume employees of *that* company can also access the information you share with PAT-Facebook. Moreover, even though we don't share your statements with Facebook, we assume that employees of Facebook may be able to make copies of information you share as you share it.
+
+Finally, PAT-Facebook's maintainer has access to all information shared with PAT-Facebook. They go by [maymay](http://Cyberbusking.org/).
+
+If this sounds like a lot of people having access to your data, that's because it is. However, **this is how Web sites work.** Like, almost every last one of them. For instance, if you use use GMail, you should be aware that Google employees can read all your email. Same deal with AOL, Hotmail, and so on. The employees of the companies whose services you use have access to the data you share with those services.
+
+Like many other web services, we enforce [HTTPS, that is, website encryption](https://en.wikipedia.org/wiki/HTTP_Secure) on every request made to our servers. This means that the other people using the free Wi-Fi at the coffee shops you go to *cannot* see information you share with PAT-Facebook. For those of you who are technical, [here are the complete results of SSL Labs' SSL Test performed against our servers](https://www.ssllabs.com/ssltest/analyze.html?d=serene-ravine-7926.herokuapp.com).
+
 ## Is information verified in any way?
 
-No.
+No. There is no approval or vetting process, whether algorithmic or human. Any and all information shared with PAT-Facebook is accepted to the database.
 
 ## I'm concerned about personal vendettas, vigilante justice, malicious spam, and other ways that people might try to abuse the system.
 
