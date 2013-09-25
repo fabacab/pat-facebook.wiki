@@ -85,3 +85,5 @@ If we actually lived in the kind of world where telling your Facebook friends th
 ## Why should someone use PAT-Facebook instead of reporting their assault to the authorities?
 
 ## I've heard that the purpose of PAT-Facebook is not to prevent rape but to interrupt rape culture. I agree that sexual violence is terrible, but I'm not sure I believe in "rape culture." What does that even mean?
+
+## Conflicts of interest, ethic of prioritizing the needs of the vulnerable
