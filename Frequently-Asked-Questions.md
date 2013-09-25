@@ -41,7 +41,7 @@ No. You must have a Facebook account to share a story. However, you do not need 
 
 ## Can I see stories about myself?
 
-Maybe. It depends on the settings the person who wrote the story chose to use.
+Maybe. It depends on the [settings](https://github.com/meitar/pat-facebook/wiki/User-Manual:Decide-Who-Knows) the person who wrote the story chose to use.
 
 ## Can I submit information about myself?
 
