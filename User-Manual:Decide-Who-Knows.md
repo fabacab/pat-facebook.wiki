@@ -2,11 +2,11 @@ This page describes the visibility options for each statement you share with the
 
 ## Your identity
 
-When reading a statement shared by others, PAT-FB only remarks that "Someone else shared this", but never reveals who until it is explicitly asked to do. You can tell PAT-FB what to do when someone asks for your identity as the author of a statement.
+When reading a statement shared by others, PAT-FB only remarks that "Someone else shared this," but never reveals who until it is explicitly asked to do. You can tell PAT-FB what to do when someone asks for your identity as the author of a statement.
 
 ### Share my identity
 
-If you choose "Share my identity", PAT-FB will display your name and a link to your Facebook profile when a reader asks for the identity of a statement's author.
+If you choose "Share my identity," PAT-FB will display your name and a link to your Facebook profile when a reader asks for the identity of a statement's author.
 
 ### Keep my identity hidden
 
@@ -32,7 +32,7 @@ Statement visibility is independent from identity visibility; even if someone ca
 
 This is the default setting.
 
-"Friends only" statements are only visible to your Facebook friends. Your friends must be logged into Facebook to view your statements or for your statements to show up in search results. If you unfriend someone, that person will no longer be able to see any of the "friends only" statements you shared. (However, keep in mind that anyone can make a copy or take a screenshot of a statement you shared when they *did* have access to it.)
+"Friends only" statements are only visible to your Facebook friends. Your friends must be logged into Facebook to view your statements or for your statements to show up in search results. If you unfriend someone, that person will no longer be able to see any of the "friends only" statements you shared (however, keep in mind that anyone can make a copy or take a screenshot of a statement you shared when they *did* have access to it).
 
 ### Only other people who have shared
 
