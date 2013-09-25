@@ -30,7 +30,7 @@ If you don't already know a person's Facebook username, you might be able to fin
 
 Facebook will never show you users you have blocked or users who have blocked you in its search results, but you can often still find their username by searching for them using a different search engine, like [Google](https://www.google.com/). For example, if you blocked Mark Zuckerberg on Facebook and didn't know his username, you could [ask Google to find his profile for you](https://www.google.com/search?q=site%3Afacebook.com%20mark%20zuckerberg) by googling for `site:facebook.com mark zuckerberg`:
 
-[TK-IMAGE:search-google-for-facebook-profile.png]
+![Screenshot of searching Google for a Facebook profile.](wiki/images/search-google-for-facebook-profile.png)
 
 In this example, we [use Google's `site:` search operator](http://www.googleguide.com/advanced_operators_reference.html#site) to show us matches for "mark zuckerberg" but only from Facebook.com. Sure enough, Mark Zuckerbeg's profile is the first result. His Facebook profile URL, along with his username (`zuck`) is also shown.
 
