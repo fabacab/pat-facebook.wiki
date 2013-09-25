@@ -10,17 +10,17 @@ To search for information about a Facebook user, type the user's legal name, Fac
 
 PAT-Facebook recognizes three different types of input for this field:
 
-* A [search query](./#search-by-query), like a legal name.
-* A [Facebook username](./#search-by-username), which is the part of the person's Facebook profile URL after `facebook.com/`. For instance, if a user's Facebook profile URL is `https://www.facebook.com/zuck`, then their Facebook username is `zuck`.
-* A [Facebook user ID number](./#search-by-id-number). Some Facebook users don't have a username, but they all have a user ID number. For instance, Facebook founder Mark Zuckerberg's user ID number is `4`, so you can also view his profile by going to [https://www.facebook.com/4](https://www.facebook.com/4).
+* A [search query](./User-Manual:Searching#search-by-query), like a legal name.
+* A [Facebook username](./User-Manual:Searching#search-by-username), which is the part of the person's Facebook profile URL after `facebook.com/`. For instance, if a user's Facebook profile URL is `https://www.facebook.com/zuck`, then their Facebook username is `zuck`.
+* A [Facebook user ID number](.User-Manual:Searching/#search-by-id-number). Some Facebook users don't have a username, but they all have a user ID number. For instance, Facebook founder Mark Zuckerberg's user ID number is `4`, so you can also view his profile by going to [https://www.facebook.com/4](https://www.facebook.com/4).
 
 #### Search by query
 
-The simplest way to find users is to type the name you think they use on Facebook, such as their legal name. [Facebook users can opt-out of being included in these search results by changing their privacy settings](https://www.facebook.com/help/124518907626945), and many do. If the user you are trying to find has chosen to hide themselves from search results, the only way for PAT-Facebook to find these users is by [searching for their username](./#search-by-username) or [searching for their Facebook user ID number](./#search-by-user-id-number). Searching for a user by their Facebook username or ID number is also the only way to find users who you have blocked or who have blocked you.
+The simplest way to find users is to type the name you think they use on Facebook, such as their legal name. [Facebook users can opt-out of being included in these search results by changing their privacy settings](https://www.facebook.com/help/124518907626945), and many do. If the user you are trying to find has chosen to hide themselves from search results, the only way for PAT-Facebook to find these users is by [searching for their username](./User-Manual:Searching#search-by-username) or [searching for their Facebook user ID number](./User-Manual:Searching#search-by-user-id-number). Searching for a user by their Facebook username or ID number is also the only way to find users who you have blocked or who have blocked you.
 
 Many of Facebook's users have the same or similar names. This means that your search query may find many users named, for example, "John Smith," not just the one John Smith you intended to find. However, you can only search for or share information about one user at a time.
 
-If your search finds more than one person, you will need to [tell PAT-Facebook which person you intended](./#disambiguating-users-in-search-results).
+If your search finds more than one person, you will need to [tell PAT-Facebook which person you intended](./User-Manual:Searching#disambiguating-users-in-search-results).
 
 #### Search by username
 
@@ -40,7 +40,7 @@ Some people on Facebook don't have a username, only a user ID number, but *all* 
 
 If you already know a person's Facebook user ID number, you can type it in and click the "Search" button. PAT-Facebook will search Facebook for that user, specifically, but it will also search Facebook for anyone else who may be using numbers in their name. If PAT-Facebook finds any possible matches, it will ask you "Which [person] did you mean?" and show you a list to choose from.
 
-If you don't already know a person's Facebook user ID number, you should look for their profile by trying to [find their username](./#search-by-username), instead. Once you find their profile URL, copy it, go to [FindMyFacebookId.com](http://findmyfacebookid.com/), and paste it into the search form there. If the URL you entered was valid, the Find My Facebook ID website will show you the user ID number associated with that profile URL.
+If you don't already know a person's Facebook user ID number, you should look for their profile by trying to [find their username](./User-Manual:Searching#search-by-username), instead. Once you find their profile URL, copy it, go to [FindMyFacebookId.com](http://findmyfacebookid.com/), and paste it into the search form there. If the URL you entered was valid, the Find My Facebook ID website will show you the user ID number associated with that profile URL.
 
 #### Notes on searching for users
 
@@ -50,4 +50,4 @@ When searching for users, PAT-Facebook tries its best to find a match even if th
 
 If PAT-Facebook finds more than one user based on the text you typed, it will present you with the question, "Which [person] did you mean?" along with a list of some possible matches. Each possible match appears as their current Facebook profile picture, their name (which is also a link to their profile), and if possible, their gender, bio, and birthday to help you find the person you intended. If there are even more possible matches than shown at first, PAT-Facebook offers you a "Show more search results…" button. Click it to load the next batch of results.
 
-If you are searching for someone with a common name, it may take many batches of search results before they appear. Remember, as of this writing, Facebook has over 900 million users. Therefore, if you are having trouble finding someone, we suggest you try [searching for them by their Facebook username](./#search-by-username).
+If you are searching for someone with a common name, it may take many batches of search results before they appear. Remember, as of this writing, Facebook has over 900 million users. Therefore, if you are having trouble finding someone, we suggest you try [searching for them by their Facebook username](./User-Manual:Searching#search-by-username).
