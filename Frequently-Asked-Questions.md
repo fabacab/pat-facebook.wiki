@@ -62,7 +62,7 @@ No. It is not possible to remove or edit a statement once it has been submitted 
 2. It is not possible to remove information from the Internet. Facebook and other social networking sites often encourage a false sense of security about how much control users have over the data they share. We want to be transparent with users that any personal information they choose to post on PAT-FB has the potential to exist online indefinitely. 
 3. It is our experience that anti-violence tools such as this one often receive a great deal of malicious spam from people who are unsupportive of survivors' right to speak about their experiences. When "griefers" choose to cyberbully survivors in this way, we want their actions to remain on record, because the most effective response to bullying is to expose it to public view.
 
-However, if you need to include more details, clarifications, updates, or changes to information you have previously shared, you can *add* information to any statement you have submitted.
+However, if you need to include more details, clarifications, updates, or changes to information you have previously shared, you will be able to *add* information to any statement you have submitted.
 
 ## What happens if I uninstall the app?
 
