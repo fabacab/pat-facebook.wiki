@@ -1,33 +1,54 @@
 Before you report a new issue with the Predator Alert Tool for Facebook (PAT-FB), please check to ensure your question is not already addressed in the list below.
 
-## How is PAT-Facebook different from the other Predator Alert Tools?
+Overview
+Sharing
+Data visibility
+Concerns about misuse
 
-## What happens when I share information about somebody?
+## Overview
+
+### What happens when I share information about somebody?
 
 * When you share information, your statement is permanently saved in the PAT-Facebook database, along with whatever visibility settings you selected for it. 
 * Depending on the visibility settings you chose, a link to your statement may appear on the Dashboards of some other PAT-Facebook users (such as people on your Friends list, or other people who have shared information about the same person you did). 
 * It will also be possible for some people to find your statement in a search—but only to people who your statement's visibility settings grants access. PAT-Facebook users who are not included by your statement's visibility setting criteria will never even be shown that your statement exists.
 * Some of the users who can see your statement may be running [the optional PAT-Facebook Alerts userscript](./Predator-Alert-Tool-for-Facebook-userscript-README). Any time the person your statement is about shows up in their Facebook feeds, a red box will appear around that person's name and userpic. 
 
-## Who can I share information about?
+### How is PAT-Facebook different from the other Predator Alert Tools?
+
+Primarily, it takes advantage of Facebook's technological mapping of our existing social networks to give you more ability to limit, target, and otherwise share information in ways that are contextually useful. 
+
+### Why is it important for survivors to be able to talk to each other?
+
+Information about rape culture, silencing of survivors, de-siloing, and the impact of post-assault support or lackthereof on long-term trauma.
+
+### Is information verified in any way?
+
+No. There is no approval or vetting process, whether algorithmic or human. Any and all information shared with PAT-Facebook is accepted to the database.
+
+### Conflicts of interest, ethic of prioritizing the needs of the vulnerable
+
+## Sharing 
+
+### Who can I share information about?
 
 You can share information about any person who has a Facebook page. This includes users who have blocked you and users you have blocked. If you want to share information about someone with a fairly common name who is not on your Friends list, we suggest looking up their [Facebook user ID](http://findmyfacebookid.com/) to make sure your statement gets attached to the correct person.
 
 To learn more about how to search for and choose users to share information about, read the [User Manual:Searching](./User-Manual:Searching) page.
 
-## Can I share information about an experience that happened to someone else?
+### What kinds of experiences can I share information about? How severe does it have to be?
+
+You can share *anything* you think might be helpful to others.
+
+### Can I share information about an experience that happened to someone else?
 
 Yes. You can share any information you want to using PAT-Facebook. This includes stories about things that have happened to friends of yours as well as to yourself. If you don't feel comfortable posting information from your own account but a friend is willing to post it for you, that is totally okay. If you heard something sketchy about a situation but don't know all the details, it's okay to post as much as you know. PAT-Facebook is here for *you*. Use it to share whatever information *you* feel will be most helpful to other people in your social network. 
 
-## Can I share information about something that happened online?
+### Can I share information about something that happened online?
 
 Yes. Again, you can share *any information you want to* using PAT-Facebook. For instance, if you're getting sexually aggressive hate mail such as rape threats from people whose Facebook accounts you know or can track down, you can absolutely share this information with PAT-Facebook. In such situations, it is useful to share as many technical details and links as you have in order to provide the most thorough data trail for others to follow when they read your statement.
 
-## Won't this tool just encourage the spread of gossip?
-
-We wouldn't call information about peoples' experience with sexual violence "gossip." That being said, don't be so down on gossip. Gossip is often devalued because it is seen as a "feminine" form of communication, but it is one of the best tools that vulnerable populations have for keeping each other safe. Gossip happens. It happens for a reason. Encouraging the spread of gossip is not a failing of PAT-Facebook. Part of PAT-Facebook's design function is to lend technological power and visibility to the Rumor Mill. 
-
-## Can I share my story anonymously?
+### Can I share my story anonymously?
 
 Yes, you can remain anonymous to other users. However, you can not remain anonymous *to Facebook*. Unless you change the default settings when you share your story, the software will never tell anyone who you are; this system never outs you.
 
@@ -35,17 +56,11 @@ Nevertheless, please do keep in mind that even if you share anonymously, details
 
 To learn more about Predator Alert Tool for Facebook's privacy and identity-concealing options when you share your story, please read the [User Manual:Decide Who Knows](./User-Manual:Decide-Who-Knows) page.
 
-## Can I share my story if I don't have a Facebook account?
+### Can I share my story if I don't have a Facebook account?
 
 No. You must have a Facebook account to share a story. However, you do not need a Facebook account to read stories that are shared publicly.
 
-## Who can see the stories I share?
-
-## Can I see stories about myself?
-
-Maybe. It depends on the [settings](https://github.com/meitar/pat-facebook/wiki/User-Manual:Decide-Who-Knows) the person who wrote the story chose to use.
-
-## Can I share information about myself?
+### Can I share information about myself?
 
 Yes! You can share information about any person who has a Facebook page, *including yourself.* Some reasons you might want to submit a statement about yourself:
 
@@ -56,7 +71,7 @@ Yes! You can share information about any person who has a Facebook page, *includ
 
 We know it can be tempting to want to "set the record straight," but please keep in mind that the purpose of PAT-Facebook is to *help survivors*. When submitting a statement about yourself, try to focus on information about you that you think will be helpful to survivors of sexual violence in your community. 
 
-## Can I remove information about myself from the database?
+### Can I remove information about myself from the database?
 
 No. It is not possible to remove or edit a statement once it has been submitted to the database. There are several reasons for this. 
 
@@ -66,17 +81,33 @@ No. It is not possible to remove or edit a statement once it has been submitted 
 
 However, if you need to include more details, clarifications, updates, or changes to information you have previously shared, you will be able to *add* information to any statement you have submitted.
 
-## What happens if I remove the app?
+### What happens if I remove the app?
 
 If you [remove the app from your Facebook account](https://www.facebook.com/help/www/204306713029340/), basically nothing changes. No information you shared with PAT-Facebook is removed. Other people can still see statements you shared with them, and they will still be able to share information about you.
 
 What *will* change is that PAT-Facebook will no longer be able to send you any notifications. If you simply want PAT-Facebook not to send you notifications, you can disable Facebook notifications from the [PAT-Facebook preferences page](TK-LINK).
 
-## What data does PAT-Facebook keep about me when I connect the app to my Facebook profile?
+
+## Data visibility
+
+
+### Who can see the stories I share?
+
+Quick and dirty explanation of privacy settings.
+
+### Can I see stories about myself?
+
+Maybe. It depends on the [settings](https://github.com/meitar/pat-facebook/wiki/User-Manual:Decide-Who-Knows) the person who wrote the story chose to use.
+
+### Can the person I'm sharing information about see what I post?
+
+Sometimes. [More info about circumstances in which this is possible, suggestions for how to limit access.]
+
+### What data does PAT-Facebook keep about me when I connect the app to my Facebook profile?
 
 PAT-Facebook records (i.e., "writes down and remembers") your Facebook user ID number, and *nothing else*. While connected to your Facebook account, PAT-Facebook also has access to your friend list and the public information on your profile. You can [remove the app](https://www.facebook.com/help/www/204306713029340/) at any time.
 
-## How secure is my data, *really*?
+### How secure is my data, *really*?
 
 PAT-Facebook currently runs on and stores data on servers provided by [Heroku, Inc.](https://www.heroku.com/) We assume that [employees of that company](https://www.linkedin.com/company/heroku) can access the information you share with PAT-Facebook. These servers are, in turn, running on hardware provided by [Amazon, Inc.](https://www.amazon.com/) We therefore assume [employees of *that* company](https://www.linkedin.com/company/amazon) can also access the information you share with PAT-Facebook. Moreover, even though we don't share your statements with Facebook, we assume that [employees of Facebook](https://www.linkedin.com/company/facebook) may be able to make copies of information you share as you share it.
 
@@ -86,22 +117,38 @@ If this sounds like a lot of people having access to your data, that's because i
 
 Like many other web services, we enforce [HTTPS, that is, website encryption](https://en.wikipedia.org/wiki/HTTP_Secure) on every request made to our servers. This means that the other people using the free Wi-Fi at the coffee shops you go to *cannot* see information you share with PAT-Facebook. For those of you who are technical, [here are the complete results of SSL Labs' SSL Test performed against our servers](https://www.ssllabs.com/ssltest/analyze.html?d=serene-ravine-7926.herokuapp.com).
 
-## Is information verified in any way?
+## Concerns about misuse
 
-No. There is no approval or vetting process, whether algorithmic or human. Any and all information shared with PAT-Facebook is accepted to the database.
+### Won't this tool just encourage the spread of gossip? 
 
-## I'm concerned about personal vendettas, vigilante justice, malicious spam, and other ways that people might try to abuse the system.
+We wouldn't call information about peoples' experiences with sexual violence "gossip." That being said, don't knock the Rumor Mill. It's often devalued as a "feminine" form of communication, but gossip has historically been one of the most effective tools that vulnerable populations have to keep ourselves informed and safe. 
 
-## What can I do if *I've* been falsely accused?
+In fact, encouraging the spread of gossip is part of PAT-Facebook's design. We want to encourage more open conversations about sexual violence, coercion, and consent in our communities. This requires creating an environment in which people feel like it's okay to communicate imperfectly. It means acknowledging that, yes, our conversations about sexual violence will sometimes include misinformation, exaggerations, messiness, mistakes, blurry memories, and even outright lies -- and that this is better than not talking about it at all.  
 
-You can talk about it publicly, perhaps by addressing the situation on your Facebook wall or submitting a statement about yourself to PAT-Facebook. The solution to "bad speech" is not censorship but more speech. We suggest you use your words.
+### What can I do if *I've* been falsely accused?
 
-## But what about legal consequences? I could go to jail!
+Try talking about it publicly, perhaps by addressing the situation on your Facebook wall or submitting a statement about yourself to PAT-Facebook. You could also ask your friends for emotional support or for help understanding why someone shared information about you that you believe is false. People have probably talked to each other before in ways that misrepresented you. What did you do then? The solution to speech you disagree with is not censorship but more speech. We suggest you use your words.
 
-If we actually lived in the kind of world where telling your Facebook friends that someone sexually assaulted you would result in that person going to jail, there would be no need for a tool like this. 
+### But what about the legal consequences? I could go to jail!
 
-## Why should someone use PAT-Facebook instead of reporting their assault to the authorities?
+If we lived in the kind of world where a person could be convicted for sexual assault just because someone mentioned it on Facebook, there would be no need for a tool like this. 
 
-## I've heard that the purpose of PAT-Facebook is not to prevent rape but to interrupt rape culture. I agree that sexual violence is terrible, but I'm not sure I believe in "rape culture." What does that even mean?
+### This seems like vigilante justice. Rape victims should report it to the police, not to the Internet.
 
-## Conflicts of interest, ethic of prioritizing the needs of the vulnerable
+PAT-Facebook is not intended as an alternative to the criminal justice system. Whether or not a person who has experienced sexual violence chooses to file a police report is entirely up to them. The purpose of PAT-Facebook is to give survivors the opportunity to share information about their experiences and seek support by connecting with other survivors. If a user has reported an assault to the police or obtained a criminal conviction, that would be *fantastic* information for them to share with PAT-Facebook. 
+
+However, most rapes go unreported and the majority of sexual boundary violations are not even reportable, but talking about these experiences can still be valuable to friends and other survivors. PAT-Facebook welcomes participation by all people whose lives have been touched by sexual violence, regardless of whether or not they have chosen to involve the police in their recovery process. 
+
+### Could this tool be used for cyberbullying?
+
+Unfortunately, yes. It the nature of abuse that any technology designed to prevent it will eventually be repurposed by abusers. As anyone who has worked in violence prevention knows, abuse mutates faster than the avian flu. There is no magic bullet, no technological or social solution that will permanently stop it. The best we can hope for is to keep building new tools as quickly as abusers can co-opt the old ones, and try to stay one step ahead. (This, by the way, is why violence prevention *needs more hackers*.)
+
+That being said, PAT-Facebook has several built-in features that make it more difficult for cyberbullies to exploit. First, while bullies may be able to post malicious messages somewhat anonymously, there is no way to send any messages *privately*. Best practice for preventing bullying is to make sure the bully's behavior is seen by others. All PAT-Facebook posts have at least some degree of public visibility and most can be accessed by concerned friends, teachers, parents, and others. Second, it is a classic tactic of cyberbullies to post harmful messages where their target can see them and then delete those messages to remove the evidence. Posts submitted to PAT-Facebook cannot be removed, which creates a permanent data trail in the case that any bullying does occur. Finally, PAT-Facebook does not notify a user when a post is shared about them. In fact, users who want to opt in to push notifications about themselves must go to considerable trouble to do so. In short, if cyberbullies do make malicious posts about another user, that user does not have to see those posts or even know that they exist unless they choose to search for them. 
+
+### You know Facebook is just going to take this down, right?
+
+Probably true. That's one reason we've been writing such fantastic and comprehensive documentation. ;) PAT-Facebook is a good tool but what's more important is that it's a good idea. We want people to know that information-sharing applications like this are possible, that they support survivors, that they are technologically easy to implement, and that there's no good excuse for not building them into every social network on the Internet. 
+
+### Aren't you concerned about being sued for libel?
+
+Nope. None of us have any money.
