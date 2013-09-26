@@ -16,7 +16,7 @@ Before you report a new issue with the Predator Alert Tool for Facebook (PAT-FB)
 
 ### How is PAT-Facebook different from the other Predator Alert Tools?
 
-Primarily, it takes advantage of Facebook's technological mapping of our existing social networks to give you more ability to limit, target, and otherwise share information in ways that are contextually useful. 
+PAT-Facebook is designed to take advantage of Facebook's ability to technologically augment our existing social relationships. Previously released Predator Alert Tools, [PAT-FetLife](https://userscripts.org/scripts/show/151016) and [PAT-OkCupid](https://userscripts.org/scripts/show/163064) showed the same information to every user. PAT-Facebook's biggest difference is the amount of control it gives users over who sees what they share. This allows survivors of sexual violence to decide whether they want to talk about their experience publicly, with just their friends, or only with other survivors. It also means that information about predatory behavior in our communities spreads through existing social channels, where it can be understood in context and shared directly with the people to whom it matters most. 
 
 ### Why is it important for survivors to be able to talk to each other?
 
