@@ -18,11 +18,12 @@ Before you [report a new issue with the Predator Alert Tool for Facebook (PAT-FB
     * [Can I remove information about myself from the database?](./Frequently-Asked-Questions#can-i-remove-information-about-myself-from-the-database)
     * [What happens if I remove the app?](./Frequently-Asked-Questions#what-happens-if-i-remove-the-app)
 * [Data visibility](./Frequently-Asked-Questions#data-visibility)
-    * [Who can see the stories I share?](./Frequently-Asked-Questions#who-can-see-stories-i-share)
+    * [Who can see stories I share?](./Frequently-Asked-Questions#who-can-see-stories-i-share)
     * [Can I see stories about myself?](./Frequently-Asked-Questions#can-i-see-stories-about-myself)
     * [Can the person I'm sharing information about see what I post?](./Frequently-Asked-Questions#can-the-person-im-sharing-information-about-see-what-i-post)
     * [What data does PAT-Facebook keep about me when I connect the app to my Facebook profile?](./Frequently-Asked-Questions#what-data-does-pat-facebook-keep-about-me-when-i-connect-the-app-to-my-facebook-profile)
     * [How secure is my data, *really*?](./Frequently-Asked-Questions#how-secure-is-my-data-really)
+    * [This seems like a good idea, but how can I trust you won't abuse your position?](./Frequently-Asked-Questions#this-seems-like-a-good-idea-but-how-can-i-trust-you-wont-abuse-your-position)
 * [Concerns about misuse](./Frequently-Asked-Questions#concerns-about-misuse)
     * [Won't this tool just encourage the spread of gossip?](./Frequently-Asked-Questions#wont-this-tool-just-encourage-the-spread-of-gossip)
     * [What can I do if *I've* been falsely accused?](./Frequently-Asked-Questions#what-can-i-do-if-ive-been-falsely-accused)
@@ -31,7 +32,6 @@ Before you [report a new issue with the Predator Alert Tool for Facebook (PAT-FB
     * [Could this tool be used for cyberbullying?](./Frequently-Asked-Questions#could-this-tool-be-used-for-cyberbullying)
     * [You know Facebook is just going to take this down, right?](./Frequently-Asked-Questions#you-know-facebook-is-just-going-to-take-this-down-right)
     * [Aren't you concerned about being sued for libel?](./Frequently-Asked-Questions#arent-you-concerned-about-being-sued-for-libel)
-    * [This seems like a good idea, but how can I trust you won't abuse your position?](./Frequently-Asked-Questions#this-seems-like-a-good-idea-but-how-can-i-trust-you-wont-abuse-your-position)
 
 ## Overview
 
@@ -189,6 +189,18 @@ If this sounds like a lot of people having access to your data, that's because i
 
 Like many other web services, we enforce [HTTPS (that is, website encryption)](https://en.wikipedia.org/wiki/HTTP_Secure) on every request made to our servers. This means that the other people using the free Wi-Fi at the coffee shops you go to, for instance, *cannot* see information you share with PAT-Facebook. For those of you who are technical, [here are the complete results of SSL Labs' SSL Test performed against our servers](https://www.ssllabs.com/ssltest/analyze.html?d=serene-ravine-7926.herokuapp.com).
 
+### This seems like a good idea, but how can I trust you won't abuse your position?
+
+Well, bluntly? You can't. But trust must start somewhere. And that's also why we did everything we can to make sure you don't need to trust *us*; you can choose someone else who you *do* trust.
+
+If you have the technological savvy to do so, you can [copy this software wholesale](https://github.com/meitar/pat-facebook/fork), [install it yourself](./Setting-up-a-development-environment), and encourage your friends and community to use it instead of our installation. If you don't have the technological savvy to do this yourself, ask your friendly neighborhood cypherpunk for help.
+
+**This software has been released into the public domain.** We put zero legal restrictions on what you can do with this software. Our goal is to lend your efforts to resist a culture of systemic sexual violence as much technological power as we are able to provide.
+
+We don't need your trust to do the right thing. We just need a conscience. We made this thing because we found it hard to sleep at night knowing we *could* do this, but hadn't yet done it.
+
+Now, we have. And so can you.
+
 ## Concerns about misuse
 
 ### Won't this tool just encourage the spread of gossip?
@@ -242,15 +254,3 @@ That's also why we *encourage* copying. There are no legal restrictions on what 
 ### Aren't you concerned about being sued for libel?
 
 Nope! None of us have any money.
-
-### This seems like a good idea, but how can I trust you won't abuse your position?
-
-Well, bluntly? You can't. But trust must start somewhere. And that's also why we did everything we can to make sure you don't need to trust *us*; you can choose someone else who you *do* trust.
-
-If you have the technological savvy to do so, you can [copy this software wholesale](https://github.com/meitar/pat-facebook/fork), [install it yourself](./Setting-up-a-development-environment), and encourage your friends and community to use it instead of our installation. If you don't have the technological savvy to do this yourself, ask your friendly neighborhood cypherpunk for help.
-
-Again, **this software has been released into the public domain.** We put zero legal restrictions on what you can do with this software. Our goal is to lend your efforts to resist a culture of systemic sexual violence as much technological power as we are able to provide.
-
-We don't need your trust to do the right thing. We just need a conscience. We made this thing because we found it hard to sleep at night knowing we *could* do this, but hadn't yet done it.
-
-Now, we have. And so can you.
