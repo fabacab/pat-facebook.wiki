@@ -1,9 +1,9 @@
-Before you report a new issue with the Predator Alert Tool for Facebook (PAT-FB), please check to ensure your question is not already addressed in the list below.
+Before you report a new issue with the Predator Alert Tool for Facebook (PAT-FB), please check to ensure your question is not already addressed below. This FAQ is made up of the following sections:
 
-Overview
-Sharing
-Data visibility
-Concerns about misuse
+* [Overview](./Frequently-Asked-Questions#overview)
+* [Sharing](./Frequently-Asked-Questions#sharing)
+* [Data visibility](./Frequently-Asked-Questions#data-visibility)
+* [Concerns about misuse](./Frequently-Asked-Questions#concerns-about-misuse)
 
 ## Overview
 
@@ -123,11 +123,13 @@ Like many other web services, we enforce [HTTPS, that is, website encryption](ht
 
 We wouldn't call information about peoples' experiences with sexual violence "gossip." That being said, don't knock the Rumor Mill. It's often devalued as a "feminine" form of communication, but gossip has historically been one of the most effective tools that vulnerable populations have to keep ourselves informed and safe. 
 
-In fact, encouraging the spread of gossip is part of PAT-Facebook's design. We want to encourage more open conversations about sexual violence, coercion, and consent in our communities. This requires creating an environment in which people feel like it's okay to communicate imperfectly. It means acknowledging that, yes, our conversations about sexual violence will sometimes include misinformation, exaggerations, messiness, mistakes, blurry memories, and even outright lies -- and that this is better than not talking about it at all.  
+In fact, encouraging the spread of gossip is part of PAT-Facebook's design. We want to encourage more open conversations about sexual violence, coercion, and consent in our communities. This requires creating an environment in which people feel like it's okay to communicate imperfectly. It means acknowledging that, yes, our conversations about sexual violence will sometimes include misinformation, exaggerations, messiness, mistakes, blurry memories, and even outright lies—and that this is better than not talking about it at all.
 
 ### What can I do if *I've* been falsely accused?
 
-Try talking about it publicly, perhaps by addressing the situation on your Facebook wall or submitting a statement about yourself to PAT-Facebook. You could also ask your friends for emotional support or for help understanding why someone shared information about you that you believe is false. People have probably talked to each other before in ways that misrepresented you. What did you do then? The solution to speech you disagree with is not censorship but more speech. We suggest you use your words.
+Try talking about it publicly, perhaps by addressing the situation on your Facebook wall or submitting a statement about yourself to PAT-Facebook. You could also ask your friends for emotional support or for help understanding why someone shared information about you that you believe is false.
+
+People have probably talked to each other before in ways that misrepresented you. What did you do then? The solution to speech you disagree with is not censorship but more speech. We suggest you use your words.
 
 ### But what about the legal consequences? I could go to jail!
 
@@ -135,19 +137,27 @@ If we lived in the kind of world where a person could be convicted for sexual as
 
 ### This seems like vigilante justice. Rape victims should report it to the police, not to the Internet.
 
-PAT-Facebook is not intended as an alternative to the criminal justice system. Whether or not a person who has experienced sexual violence chooses to file a police report is entirely up to them. The purpose of PAT-Facebook is to give survivors the opportunity to share information about their experiences and seek support by connecting with other survivors. If a user has reported an assault to the police or obtained a criminal conviction, that would be *fantastic* information for them to share with PAT-Facebook. 
+PAT-Facebook is not intended as an alternative to the criminal justice system. Whether or not a person who has experienced sexual violence chooses to file a police report is entirely up to them.
 
-However, most rapes go unreported and the majority of sexual boundary violations are not even reportable, but talking about these experiences can still be valuable to friends and other survivors. PAT-Facebook welcomes participation by all people whose lives have been touched by sexual violence, regardless of whether or not they have chosen to involve the police in their recovery process. 
+The purpose of PAT-Facebook is to give survivors an opportunity to share information about their experiences and seek support by connecting with other survivors. If a user has reported an assault to the police or obtained a criminal conviction, that would be *fantastic* information for them to share with PAT-Facebook. 
+
+However, most rapes go unreported and the majority of sexual boundary violations are not even "reportable," but talking about these experiences can still be valuable to friends and other survivors. PAT-Facebook welcomes participation by all people whose lives have been touched by sexual violence, regardless of whether or not they have chosen to involve the police in their recovery process.
 
 ### Could this tool be used for cyberbullying?
 
 Unfortunately, yes. It the nature of abuse that any technology designed to prevent it will eventually be repurposed by abusers. As anyone who has worked in violence prevention knows, abuse mutates faster than the avian flu. There is no magic bullet, no technological or social solution that will permanently stop it. The best we can hope for is to keep building new tools as quickly as abusers can co-opt the old ones, and try to stay one step ahead. (This, by the way, is why violence prevention *needs more hackers*.)
 
-That being said, PAT-Facebook has several built-in features that make it more difficult for cyberbullies to exploit. First, while bullies may be able to post malicious messages somewhat anonymously, there is no way to send any messages *privately*. Best practice for preventing bullying is to make sure the bully's behavior is seen by others. All PAT-Facebook posts have at least some degree of public visibility and most can be accessed by concerned friends, teachers, parents, and others. Second, it is a classic tactic of cyberbullies to post harmful messages where their target can see them and then delete those messages to remove the evidence. Posts submitted to PAT-Facebook cannot be removed, which creates a permanent data trail in the case that any bullying does occur. Finally, PAT-Facebook does not notify a user when a post is shared about them. In fact, users who want to opt in to push notifications about themselves must go to considerable trouble to do so. In short, if cyberbullies do make malicious posts about another user, that user does not have to see those posts or even know that they exist unless they choose to search for them. 
+That being said, PAT-Facebook has several built-in features that make it more difficult for cyberbullies to exploit.
+
+1. First, while bullies may be able to post malicious messages somewhat anonymously, there is no way to send any messages *privately*. Best practice for preventing bullying is to make sure the bully's behavior is seen by others. All PAT-Facebook posts have at least some degree of public visibility and most can be accessed by concerned friends, teachers, parents, and others.
+2. Second, it is a classic tactic of cyberbullies to post harmful messages where their target can see them and then delete those messages to remove the evidence. Posts submitted to PAT-Facebook cannot be removed, which creates a permanent data trail in the case that any bullying does occur.
+3. Finally, PAT-Facebook does not notify a user when a post is shared about them. In fact, users who want to opt in to push notifications about themselves must go to considerable trouble to do so. In short, if cyberbullies do make malicious posts about another user, that user does not have to see those posts or even know that they exist unless they choose to search for them.
+
+Fundamentally, bullying is not a problem that is solvable merely by writing a computer program. For example, email, a telephone, pieces of pens and paper, and even Facebook itself have all been used to bully people. If you believe PAT-Facebook should not be used because it has the potential to be used by some people to harass others, how do you justify your use of any of those more popular communication tools that are also used by some people to harass others?
 
 ### You know Facebook is just going to take this down, right?
 
-Probably true. That's one reason we've been writing such fantastic and comprehensive documentation. ;) PAT-Facebook is a good tool but what's more important is that it's a good idea. We want people to know that information-sharing applications like this are possible, that they support survivors, that they are technologically easy to implement, and that there's no good excuse for not building them into every social network on the Internet. 
+Yeah, probably. That's one reason we've been writing such fantastic and comprehensive documentation. ;) PAT-Facebook is a good tool but what's more important is that it's a good idea. We want people to know that information-sharing applications like this are possible, that they support survivors, that they are technologically easy to implement, and that there's no good excuse for not building them into every social network on the Internet.
 
 ### Aren't you concerned about being sued for libel?
 
