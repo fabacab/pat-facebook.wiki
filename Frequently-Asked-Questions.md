@@ -2,7 +2,7 @@ Before you [report a new issue with the Predator Alert Tool for Facebook (PAT-FB
 
 * [Overview](./Frequently-Asked-Questions#overview)
     * [What happens when I share information about somebody?](./Frequently-Asked-Questions#what-happens-when-i-share-information-about-somebody)
-    * [How is PAT-Facebook different from the other Predator Alert Tools?](./Frequently-Asked-Questions#how-is-pat-facebook-different-from-other-predator-alert-tools)
+    * [How is PAT-Facebook different from other Predator Alert Tools?](./Frequently-Asked-Questions#how-is-pat-facebook-different-from-other-predator-alert-tools)
     * [Why is it important for survivors to be able to talk to each other?](./Frequently-Asked-Questions#why-is-it-important-for-survivors-to-be-able-to-talk-to-each-other)
     * [Is information verified in any way?](./Frequently-Asked-Questions#is-information-verified-in-any-way)
     * [Don't you think this tool could hurt some people?](./Frequently-Asked-Questions#dont-you-think-this-tool-could-hurt-some-people)
@@ -31,7 +31,7 @@ Before you [report a new issue with the Predator Alert Tool for Facebook (PAT-FB
     * [Could this tool be used for cyberbullying?](./Frequently-Asked-Questions#could-this-tool-be-used-for-cyberbullying)
     * [You know Facebook is just going to take this down, right?](./Frequently-Asked-Questions#you-know-facebook-is-just-going-to-take-this-down-right)
     * [Aren't you concerned about being sued for libel?](./Frequently-Asked-Questions#arent-you-concerned-about-being-sued-for-libel)
-    * [This seems like a good idea, but how can I trust that you won't abuse your position?](./Frequently-Asked-Questions#this-seems-like-a-good-idea-but-how-can-i-trust-you-wont-abuse-your-position)
+    * [This seems like a good idea, but how can I trust you won't abuse your position?](./Frequently-Asked-Questions#this-seems-like-a-good-idea-but-how-can-i-trust-you-wont-abuse-your-position)
 
 ## Overview
 
@@ -43,7 +43,7 @@ Short story long: When you share information, your statement is permanently save
 
 PAT-Facebook users who are not included by your statement's visibility setting will never even be shown that your statement exists. Some of the users who can see your statement may be running [the optional PAT-Facebook Alerts userscript](./Predator-Alert-Tool-for-Facebook-userscript-README). Any time the person your statement is about shows up in their Facebook feeds, a red box will appear around that person's name and profile picture.
 
-### How is PAT-Facebook different from the other Predator Alert Tools?
+### How is PAT-Facebook different from other Predator Alert Tools?
 
 PAT-Facebook's biggest difference is the amount of control it gives users over who sees what they share. This allows survivors of sexual violence to decide whether they want to talk about their experience publicly, only with their friends, or only with other survivors. It also means that information about predatory behavior in our communities spreads through existing relationships, where it can be understood in the context of those relationships and shared directly with the people to whom it matters most.
 
@@ -149,7 +149,7 @@ What *will* change is that PAT-Facebook will no longer be able to send you any n
 
 ## Data visibility
 
-### Who can see the stories I share?
+### Who can see stories I share?
 
 That's up to you. You can choose to make the information you share public. You can also limit the visibility of the information youshare to your Facebook friends only, to other people who have shared information about the same person, or only to people on your Facebook friend list who have *also* shared information about the same person. For a detailed explanation of these options, please read the [User Manual:Decide Who Knows](./User-Manual:Decide-Who-Knows) page.
 
