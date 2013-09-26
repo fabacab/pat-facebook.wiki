@@ -1,12 +1,12 @@
 # Predator Alert Tool for Facebook (browser tool)
 
-Automatically searches for any available information in the Predator Alert Tool database about people who show up on your Facebook timeline and newsfeed as you browse Facebook.com. If it finds any, the tool "red-boxes" links to those people's profiles and offers a link to the information it found for you to view. For the most thorough alerts, [add the Predator Alert Tool for Facebook app to your Facebook account](https://apps.facebook.com/predator-alert-tool).
+Automatically searches for any available information in the Predator Alert Tool database about people who show up on your Facebook timeline and newsfeed as you browse Facebook.com. If it finds any, the tool "red-boxes" links to those people's profiles and offers a link to the information it found for you to view. For the most thorough alerts, [add the Predator Alert Tool for Facebook app to your Facebook account](https://apps.facebook.com/predator-alert-tool/).
 
 ## How it works
 
 There are two major parts to the Predator Alert Tool for Facebook software. The first is a server-side Facebook app where Facebook users can share about an experience they had regarding any other Facebook user's behavior. The second is a browser-side tool, called a "userscript," that automatically searches for any stories about the people who show up on your Facebook timeline and newsfeed as you browse Facebook.com. If it finds any, the tool "red-boxes" links to those people's profiles and offers a link to the stories it found.
 
-Both of these pieces work independently. You can use the Predator Alert Tool for Facebook app inside Facebook without ever installing the browser-side tool on your device, and you can use the browser-side tool without ever allowing the Facebook app access to your Facebook account. (However, in the latter case, the tool will only be able to find stories shared with everyone, not friends-only or other visibility-restricted stories.)
+Both of these pieces work independently. You can use the Predator Alert Tool for Facebook app inside Facebook without ever installing the browser-side tool on your device, and you can use the browser-side tool without ever allowing the Facebook app access to your Facebook account (however, in the latter case, the tool will only be able to find stories shared with everyone, not friends-only or other visibility-restricted stories).
 
 ### Step 1: Contributing your story
 
@@ -40,5 +40,7 @@ It takes time, heart, and material resources to ensure that this software contin
 
 ## Change log
 
+* Version 0.1.1:
+    * Ignore oneself when scanning for users to search for information on PAT-FB server.
 * Version 0.1:
     * First client release.
