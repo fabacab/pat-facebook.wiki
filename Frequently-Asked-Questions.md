@@ -250,7 +250,7 @@ Nope! None of us have any money.
 
 Well, bluntly? You can't. But trust must start somewhere. And that's also why we did everything we can to make sure you don't need to trust *us*; you can choose someone else who you *do* trust.
 
-If you have the technological savvy to do so, you can copy this software wholesale, install it yourself, and encourage your friends and community to use it instead of our installation. If you don't have the technological savvy to do this yourself, ask your friendly neighborhood cypherpunk for help.
+If you have the technological savvy to do so, you can [copy this software wholesale](https://github.com/meitar/pat-facebook/fork), [install it yourself](./Setting-up-a-development-environment), and encourage your friends and community to use it instead of our installation. If you don't have the technological savvy to do this yourself, ask your friendly neighborhood cypherpunk for help.
 
 Again, **this software has been released into the public domain.** We put zero legal restrictions on what you can do with this software. Our goal is to lend your efforts to resist a culture of systemic sexual violence as much technological power as we are able to provide.
 
