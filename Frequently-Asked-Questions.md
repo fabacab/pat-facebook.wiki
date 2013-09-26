@@ -13,6 +13,8 @@ Before you report a new issue with the Predator Alert Tool for Facebook (PAT-FB)
 
 You can share information about any person who has a Facebook page. This includes users who have blocked you and users you have blocked. If you want to submit information about someone with a fairly common name who is not on your Friends list, we suggest looking up their [Facebook user ID](http://findmyfacebookid.com/) to make sure your statement gets attached to the correct person.
 
+To learn more about how to search for and choose users to share information about, read the [User Manual:Searching](./User-Manual:Searching) page.
+
 ## Can I submit information about an experience that happened to someone else?
 
 Yes. You can share any information you want to using PAT-Facebook. This includes stories about things that have happened to friends of yours as well as to yourself. If you don't feel comfortable posting information from your own account but a friend is willing to post it for you, that is totally okay. If you heard something sketchy about a situation but don't know all the details, it's okay to post as much as you know. PAT-Facebook is here for *you*. Use it to share whatever information *you* feel will be most helpful to other people in your social network. 
