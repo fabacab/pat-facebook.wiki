@@ -113,7 +113,7 @@ PAT-Facebook currently runs on and stores data on servers provided by [Heroku, I
 
 Finally, PAT-Facebook's maintainer has access to all information shared with PAT-Facebook. They go by [maymay](http://Cyberbusking.org/). They [don't work for anyone](https://www.linkedin.com/in/meitar).
 
-If this sounds like a lot of people having access to your data, that's because it is. However, **this is how Web sites work.** Like, almost every last one of them. For instance, if you use use GMail, you should be aware that Google employees can read all your email. Same deal with AOL, Hotmail, and so on. The employees of the companies whose services you use have access to the data you share with those services.
+If this sounds like a lot of people having access to your data, that's because it is. However, **this is how Web sites work.** Like, almost every last one of them. For instance, if you use GMail, you should be aware that Google employees can read all your email. Same deal with AOL, Hotmail, and so on. The employees of the companies whose services you use have access to the data you share with those services.
 
 Like many other web services, we enforce [HTTPS, that is, website encryption](https://en.wikipedia.org/wiki/HTTP_Secure) on every request made to our servers. This means that the other people using the free Wi-Fi at the coffee shops you go to *cannot* see information you share with PAT-Facebook. For those of you who are technical, [here are the complete results of SSL Labs' SSL Test performed against our servers](https://www.ssllabs.com/ssltest/analyze.html?d=serene-ravine-7926.herokuapp.com).
 
