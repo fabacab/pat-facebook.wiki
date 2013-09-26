@@ -20,6 +20,8 @@ PAT-Facebook is designed to take advantage of Facebook's ability to technologica
 
 ### Why is it important for survivors to be able to talk to each other?
 
+Abuse thrives on silence. The overwhelming majority of sexual assaults are committed by a small number of repeat offenders. These abusers get away with it again and again by shaming their victims into believing that they are the only one, that the rape was their fault, that they will not be believed if they speak up, etc. Often, that shame is reinforced by external cultural messages about appropriate sexual behavior and the normalization of sexual aggression. This kind of silencing is especially pernicious in the case of acquaintance rape, which makes up 95% of all sexual assault. When someone's consent is violated by a friend, relative, co-worker, date, or someone else known to them, it often takes them months or even years to realize that what happened was rape.
+
 Information about rape culture, silencing of survivors, de-siloing, and the impact of post-assault support or lackthereof on long-term trauma.
 
 ### Is information verified in any way?
