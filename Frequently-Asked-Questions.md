@@ -61,9 +61,6 @@ Finally, [the degree of trauma sustained by survivors of sexual abuse is influen
 
 The ability to talk with other survivors about one's experience, and especially about similar experiences *with the same abuser*, can immensely mitigate all of the above. It can help a survivor see their abuser's actions, and their community's response to those actions, as a pattern rather than as a situation they may feel personally responsible for. This validation and relief from shame also encourages sharing information with other potentially vulnerable individuals. Meaningful emotional support is also vital to survivors' healing and recovery process.
 
-
-Information about rape culture, silencing of survivors, de-siloing, and the impact of post-assault support or lackthereof on long-term trauma.
-
 ### Is information verified in any way?
 
 No. There is no approval or vetting process. Any and all information shared with PAT-Facebook is accepted to the database.
