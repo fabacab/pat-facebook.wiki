@@ -9,26 +9,32 @@ Before you report a new issue with the Predator Alert Tool for Facebook (PAT-FB)
 
 ### What happens when I share information about somebody?
 
-* When you share information, your statement is permanently saved in the PAT-Facebook database, along with whatever visibility settings you selected for it. 
-* Depending on the visibility settings you chose, a link to your statement may appear on the Dashboards of some other PAT-Facebook users (such as people on your Friends list, or other people who have shared information about the same person you did). 
-* It will also be possible for some people to find your statement in a search—but only to people who your statement's visibility settings grants access. PAT-Facebook users who are not included by your statement's visibility setting criteria will never even be shown that your statement exists.
-* Some of the users who can see your statement may be running [the optional PAT-Facebook Alerts userscript](./Predator-Alert-Tool-for-Facebook-userscript-README). Any time the person your statement is about shows up in their Facebook feeds, a red box will appear around that person's name and userpic. 
+Long story short: very little. Your statement is permanently saved in the PAT-Facebook database, but most of the people who can read your statement aren't even notified it exists unless they search for it or have opted-in to receive notifications for new information shared on the person you're sharing information about. Your story simply exists for others to find in the context of their own searches.
+
+Short story long: When you share information, your statement is permanently saved in the PAT-Facebook database, along with whatever visibility settings you selected for it. Depending on the settings you chose, a link to your statement may appear on the app Dashboards of some other PAT-Facebook users (such as people on your friend list, or other people who have shared information about the same person you did). It will also be possible for some people to find your statement in a search—but only people who your statement's visibility settings grants access.
+
+PAT-Facebook users who are not included by your statement's visibility setting criteria will never even be shown that your statement exists. Some of the users who can see your statement may be running [the optional PAT-Facebook Alerts userscript](./Predator-Alert-Tool-for-Facebook-userscript-README). Any time the person your statement is about shows up in their Facebook feeds, a red box will appear around that person's name and profile picture.
 
 ### How is PAT-Facebook different from the other Predator Alert Tools?
 
-PAT-Facebook is designed to take advantage of Facebook's ability to technologically augment our existing social relationships. Previously released Predator Alert Tools, [PAT-FetLife](https://userscripts.org/scripts/show/151016) and [PAT-OkCupid](https://userscripts.org/scripts/show/163064) showed the same information to every user. PAT-Facebook's biggest difference is the amount of control it gives users over who sees what they share. This allows survivors of sexual violence to decide whether they want to talk about their experience publicly, with just their friends, or only with other survivors. It also means that information about predatory behavior in our communities spreads through existing social channels, where it can be understood in context and shared directly with the people to whom it matters most. 
+PAT-Facebook takes advantage of Facebook's ability to technologically augment our existing social relationships. Previously released Predator Alert Tools, [PAT-FetLife](https://userscripts.org/scripts/show/151016) and [PAT-OkCupid](https://userscripts.org/scripts/show/163064) showed the same information to every user. PAT-Facebook's biggest difference is the amount of control it gives users over who sees what they share. This allows survivors of sexual violence to decide whether they want to talk about their experience publicly, with just their friends, or only with other survivors. It also means that information about predatory behavior in our communities spreads through existing social channels, where it can be understood in context and shared directly with the people to whom it matters most. 
 
 ### Why is it important for survivors to be able to talk to each other?
 
-Abuse thrives on silence. The overwhelming majority of sexual assaults are committed by a small number of repeat offenders. These abusers get away with it again and again by shaming their victims into believing that they are the only one, that the rape was their fault, that they will not be believed if they speak up, etc. Often, that shame is reinforced by external cultural messages about appropriate sexual behavior and the normalization of sexual aggression. This kind of silencing is especially pernicious in the case of acquaintance rape, which makes up 95% of all sexual assault. When someone's consent is violated by a friend, relative, co-worker, date, or someone else known to them, it often takes them months or even years to realize that what happened was rape.
+Abuse thrives on silence. The overwhelming majority of sexual assaults are committed by a small number of repeat offenders. These abusers get away with it again and again by shaming their victims into believing that they are the only one, that the rape was their fault, that they will not be believed if they speak up, etc. Often, that shame is reinforced by external cultural messages about appropriate sexual behavior and the normalization of sexual aggression. This kind of silencing is especially pernicious in the case of acquaintance rape, which makes up 95% of all sexual assault. When someone's consent is violated by a friend, relative, co-worker, date, or someone else known to them, it often takes them months or even years to realize that what happened was rape. Finally, the degree of trauma sustained by survivors of sexual abuse is influenced not only by the severity of the abuse itself but by the kind of support or lack thereof they receive afterwards. 
+
+The ability to talk with other survivors about one's experience, and especially about similar experiences *with the same abuser*, can mitigate all of the above immensely. It can help a survivor see their abuser's actions, and their community's response to those actions, as a pattern rather than as a situation they may feel personally responsible for. This validation and relief from shame also encourages sharing information with other potentially vulnerable individuals. Meaningful emotional support is also vital to survivors' healing and recovery process. 
 
 Information about rape culture, silencing of survivors, de-siloing, and the impact of post-assault support or lackthereof on long-term trauma.
 
 ### Is information verified in any way?
 
-No. There is no approval or vetting process, whether algorithmic or human. Any and all information shared with PAT-Facebook is accepted to the database.
+No. There is no approval or vetting process. Any and all information shared with PAT-Facebook is accepted to the database. We do not believe that it is appropriate for an outside moderator, whether algorithmic or human, to view and make determinations about the veracity of other peoples' personal experiences. The purpose of PAT-Facebook is to give survivors a way to share information with each other that they might not feel comfortable sharing directly. Some of this information may be misrepresentative, exaggerated, or simply false. We trust our users' critical faculties and their superior understanding of their own social contexts to determine for themselves what information is valuable to them and what information they find untrustworthy.
 
-### Conflicts of interest, ethic of prioritizing the needs of the vulnerable
+### Don't you think this tool could hurt some people?
+
+Every technology has the potential to be used maliciously. By providing this tool to help connect survivors with each other, we may simultaneously be making it easier for some people to publicize harmful or insulting statements about others. The tool's ability to be misused in this way is not a good enough reason to keep it out of the hands of the people who can be helped or kept safe by it. When a conflict of interests exists, PAT-Facebook is grounded in an ethic of prioritizing the needs of the most vulnerable. Right now, although this tool's existence has potential to do some harm, the *lack* of survivor support technologies like this one does a great deal more harm. 
+
 
 ## Sharing 
 
@@ -40,7 +46,11 @@ To learn more about how to search for and choose users to share information abou
 
 ### What kinds of experiences can I share information about? How severe does it have to be?
 
-You can share *anything* you think might be helpful to others.
+You can share *anything* you think might be helpful to others or that you want to connect with others about. Think of using PAT-Facebook less like "filing a police report" and more like "leaving a bad review." 
+
+If someone sexually assaulted you and has been criminally convicted for it, that is certainly information you can share with PAT-Facebook, but if you were raped by someone you know and you don't feel safe talking to the police about it, that is information you can share, too. If you had an experience where your boundaries were violated but you're not sure if it "counts" as rape, you can share any information you want to about that experience. If you think you might've had sex with someone while you were drunk but you're not really sure what happened, you can share that. If something happened when you were a child that you don't have a clear memory of but you know it made you uncomfortable, you can write that in a PAT-Facebook statement. 
+
+If you have a friend who you think is generally a good guy and you don't want him to get in trouble or anything but sometimes he gets kinda grabby and you think other people should know, share that. If someone smacked your ass at a party. If your friend's partner constantly makes suggestive jokes and it clearly makes your friend uncomfortable. If someone lied about their STD status to get you to have sex with them. If your play partner ignored a safeword. If you don't feel very safe being alone in a house with somebody but you can't put your finger on why and worry maybe you're being oversensitive. It might help to hear that someone else is feeling the same way. It's okay to share information about somebody even if you don't hate their guts or don't totally understand what happened. This is just a place to talk. 
 
 ### Can I share information about an experience that happened to someone else?
 
@@ -48,7 +58,11 @@ Yes. You can share any information you want to using PAT-Facebook. This includes
 
 ### Can I share information about something that happened online?
 
-Yes. Again, you can share *any information you want to* using PAT-Facebook. For instance, if you're getting sexually aggressive hate mail such as rape threats from people whose Facebook accounts you know or can track down, you can absolutely share this information with PAT-Facebook. In such situations, it is useful to share as many technical details and links as you have in order to provide the most thorough data trail for others to follow when they read your statement.
+Yes. Again, you can share *any information you want to* using PAT-Facebook. For instance, if you're getting sexually aggressive hate mail such as rape threats from people whose Facebook accounts you know or can track down, you can absolutely share this information with PAT-Facebook.If you feel comfortable doing, so consider including technical details such as links, screenshots, or copies of abusive e-mail or text messages for others to see.
+
+### Can I submit more than one statement about the same person?
+
+Yes. You can submit as many separate statements as you want about as many people as you want. You might want to do this in order to talk about distinct incidents that happened at different times, or you might want to submit different statements with different visibility settings in order to protect your privacy.
 
 ### Can I share my story anonymously?
 
@@ -92,10 +106,9 @@ What *will* change is that PAT-Facebook will no longer be able to send you any n
 
 ## Data visibility
 
-
 ### Who can see the stories I share?
 
-Quick and dirty explanation of privacy settings.
+That's up to you. You can choose to make the information you share public. You can also limit visibility to your Friends only, to other people who have shared information about the same person, or to only people on your Friends list who have *also* shared information about the same person. See [explanation of privacy settings] for more information.
 
 ### Can I see stories about myself?
 
@@ -103,7 +116,18 @@ Maybe. It depends on the [settings](https://github.com/meitar/pat-facebook/wiki/
 
 ### Can the person I'm sharing information about see what I post?
 
-Sometimes. [More info about circumstances in which this is possible, suggestions for how to limit access.]
+It's possible. Someone you share information about can see your statement if:
+    
+    * You share your statement publicly.
+    * You share your statement with Friends only and they are on your Friends list.
+    * You limit sharing to other people who have shared about that person, and that person has shared information about themself.
+    * Also, anyone who has access to your post could potentially take a screenshot or copy/paste the text and forward it to the person it is about.
+    
+    The best way to prevent your statement from being visible to somebody is to set the statement to Friends Only and remove the person from your Friends list. However, we understand that it is not always possible or desirable to unfriend somebody you want to share information about. 
+    
+    If you do choose to share your statement with other survivors, your statement will only be visible to the person it is about if they have also submitted a statement about themself. Self-reported statements can not be submitted anonymously, which means you will be able to see if they have done this. Keep in mind, however, that if the person submits a statement about themself *after* you have submitted yours, your statement will become visible to them.
+    
+    Also remember that you can submit as many statements about a person as you wish. So, for example, if I wanted to share some information about Chuck Bass but didn't want him to see it, I might write up one post with details set to Friends Only and another anonymous post to share with other survivors that simply says, "I have some information about Chuck Bass. Please contact me privately." If Chuck is not on my Friends list, the first post won't be vulnerable to him. The second post might be vulnerable to him, but in order to contact me he would have to click a link to request my identity. All identity requests come directly to me, so if I saw one from Chuck or a friend of Chuck's who I didn't trust, I could ignore it. Whereas, if I got an identity request from someone I did trust, I could send them a message with the information I want to share. 
 
 ### What data does PAT-Facebook keep about me when I connect the app to my Facebook profile?
 
@@ -129,9 +153,10 @@ In fact, encouraging the spread of gossip is part of PAT-Facebook's design. We w
 
 ### What can I do if *I've* been falsely accused?
 
-Try talking about it publicly, perhaps by addressing the situation on your Facebook wall or submitting a statement about yourself to PAT-Facebook. You could also ask your friends for emotional support or for help understanding why someone shared information about you that you believe is false.
+There are no "accusations" on PAT-Facebook, false or otherwise. PAT-Facebook is a technology that collects and shares information about peoples' experiences and beliefs. It is not an authority to which one can report or an enforcement mechanism of any kind. There are no direct consequences to being tagged in a PAT-Facebook statement. If there are enforcement mechanisms in place in your community to prevent sexual violence -- such as laws, accountability processes, social shaming, etc. -- you may be subject to those.
 
-People have probably talked to each other before in ways that misrepresented you. What did you do then? The solution to speech you disagree with is not censorship but more speech. We suggest you use your words.
+If someone has shared information through PAT-Facebook that you feel misrepresents you, try talking about it publicly, perhaps by addressing the situation on your Facebook wall or submitting a statement about yourself to PAT-Facebook. You could also ask your friends for emotional support or for help understanding why someone shared information about you that you believe is false. Treat misinformation about yourself that you see on PAT-Facebook the same way you would treat misinformation about yourself that you overheard at a party.  People have probably talked
+about you before in ways that you did not like. What did you do then? The solution to speech you disagree with is not censorship but more speech. We suggest you use your words.
 
 ### But what about the legal consequences? I could go to jail!
 
@@ -167,4 +192,4 @@ That's also why we *encourage* copying. There are no legal restrictions on what 
 
 ### Aren't you concerned about being sued for libel?
 
-Nope. None of us have any money.
+Nope! None of us have any money.
