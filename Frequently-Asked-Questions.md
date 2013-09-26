@@ -145,7 +145,7 @@ However, most rapes go unreported and the majority of sexual boundary violations
 
 ### Could this tool be used for cyberbullying?
 
-Unfortunately, yes. It the nature of abuse that any technology designed to prevent it will eventually be repurposed by abusers. As anyone who has worked in violence prevention knows, abuse mutates faster than the avian flu. There is no magic bullet, no technological or social solution that will permanently stop it. The best we can hope for is to keep building new tools as quickly as abusers can co-opt the old ones, and try to stay one step ahead. (This, by the way, is why violence prevention *needs more hackers*.)
+Unfortunately, yes. The nature of abuse is such that any technology designed to prevent it will eventually be repurposed by abusers. As anyone who has worked in violence prevention knows, abuse mutates faster than the avian flu. There is no magic bullet, no technological or social solution that will permanently stop it. The best we can hope for is to keep building new tools as quickly as abusers can co-opt the old ones, and try to stay one step ahead. (This, by the way, is why violence prevention *needs more hackers*.)
 
 That being said, PAT-Facebook has several built-in features that make it more difficult for cyberbullies to exploit.
 
@@ -153,11 +153,15 @@ That being said, PAT-Facebook has several built-in features that make it more di
 2. Second, it is a classic tactic of cyberbullies to post harmful messages where their target can see them and then delete those messages to remove the evidence. Posts submitted to PAT-Facebook cannot be removed, which creates a permanent data trail in the case that any bullying does occur.
 3. Finally, PAT-Facebook does not notify a user when a post is shared about them. In fact, users who want to opt in to push notifications about themselves must go to considerable trouble to do so. In short, if cyberbullies do make malicious posts about another user, that user does not have to see those posts or even know that they exist unless they choose to search for them.
 
-Fundamentally, bullying is not a problem that is solvable merely by writing a computer program. For example, email, a telephone, pieces of pens and paper, and even Facebook itself have all been used to bully people. If you believe PAT-Facebook should not be used because it has the potential to be used by some people to harass others, how do you justify your use of any of those more popular communication tools that are also used by some people to harass others?
+Bullying is not a problem that is solvable merely by writing a computer program. For example, email, telephones, a pen and paper, and even Facebook itself have all been used to bully people. If you believe PAT-Facebook should not be used because it has the potential to be used by some people to harass others, how do you justify your use of any of those more popular communication tools that are also used by some people to harass others?
 
 ### You know Facebook is just going to take this down, right?
 
-Yeah, probably. That's one reason we've been writing such fantastic and comprehensive documentation. ;) PAT-Facebook is a good tool but what's more important is that it's a good idea. We want people to know that information-sharing applications like this are possible, that they support survivors, that they are technologically easy to implement, and that there's no good excuse for not building them into every social network on the Internet.
+Yeah, probably. That's one reason we've been writing such fantastic and comprehensive documentation. ;) PAT-Facebook is a good tool but what's more important is that it's a good idea.
+
+We want people to know that information-sharing applications like this are possible, that they support survivors, that they are technologically easy to implement, and that there's no good excuse for not building them into every social network on the Internet.
+
+That's also why we *encourage* copying. There are no legal restrictions on what you are allowed to do with this software. We claim no ownership, copyright, or intellectual property rights to this program.
 
 ### Aren't you concerned about being sued for libel?
 
