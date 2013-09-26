@@ -253,4 +253,4 @@ That's also why we *encourage* copying. There are no legal restrictions on what 
 
 ### Aren't you concerned about being sued for libel?
 
-Nope! None of us have any money.
+Nope. None of us have any money.
