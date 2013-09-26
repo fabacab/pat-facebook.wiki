@@ -2,7 +2,7 @@ This page describes the visibility options for each statement you share with the
 
 ## Your identity
 
-When reading a statement shared by others, PAT-FB only remarks that "Someone else shared this," but never reveals who until it is explicitly asked to do. You can tell PAT-FB what to do when someone asks for your identity as the author of a statement.
+When reading a statement shared by others, PAT-FB only remarks that "Someone else shared this," but never reveals who until it is explicitly asked to disclose that information. You can tell PAT-FB what to do when someone asks for your identity as the author of a statement.
 
 ### Share my identity
 
