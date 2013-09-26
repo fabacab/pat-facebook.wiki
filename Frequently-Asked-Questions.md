@@ -4,20 +4,22 @@ Before you report a new issue with the Predator Alert Tool for Facebook (PAT-FB)
 
 ## What happens when I share information about somebody?
 
-* When you submit information, your statement is permanently saved in the PAT-Facebook database, along with whatever visibility settings you selected for it. 
+* When you share information, your statement is permanently saved in the PAT-Facebook database, along with whatever visibility settings you selected for it. 
 * Depending on the visibility settings you chose, a link to your statement may appear on the Dashboards of some other PAT-Facebook users (such as people on your Friends list, or other people who have shared information about the same person you did). 
-* It will also be possible for some people to find your statement in a search -- but only the people who you have approved of it being visible to. PAT-Facebook users who are not approved by you will never even be shown that your statement exists. 
-* Some of the users you approved may be running the optional PAT-Facebook Alerts userscript. Any time the person your statement is about shows up in their Facebook feeds, a red box will appear around that person's name and userpic. 
+* It will also be possible for some people to find your statement in a search—but only to people who your statement's visibility settings grants access. PAT-Facebook users who are not included by your statement's visibility setting criteria will never even be shown that your statement exists.
+* Some of the users who can see your statement may be running [the optional PAT-Facebook Alerts userscript](./Predator-Alert-Tool-for-Facebook-userscript-README). Any time the person your statement is about shows up in their Facebook feeds, a red box will appear around that person's name and userpic. 
 
-## Who can I submit information about?
+## Who can I share information about?
 
-You can share information about any person who has a Facebook page. This includes users who have blocked you and users you have blocked. If you want to submit information about someone with a fairly common name who is not on your Friends list, we suggest looking up their [Facebook user ID](http://findmyfacebookid.com/) to make sure your statement gets attached to the correct person.
+You can share information about any person who has a Facebook page. This includes users who have blocked you and users you have blocked. If you want to share information about someone with a fairly common name who is not on your Friends list, we suggest looking up their [Facebook user ID](http://findmyfacebookid.com/) to make sure your statement gets attached to the correct person.
 
-## Can I submit information about an experience that happened to someone else?
+To learn more about how to search for and choose users to share information about, read the [User Manual:Searching](./User-Manual:Searching) page.
+
+## Can I share information about an experience that happened to someone else?
 
 Yes. You can share any information you want to using PAT-Facebook. This includes stories about things that have happened to friends of yours as well as to yourself. If you don't feel comfortable posting information from your own account but a friend is willing to post it for you, that is totally okay. If you heard something sketchy about a situation but don't know all the details, it's okay to post as much as you know. PAT-Facebook is here for *you*. Use it to share whatever information *you* feel will be most helpful to other people in your social network. 
 
-## Can I submit information about something that happened online?
+## Can I share information about something that happened online?
 
 Yes. Again, you can share *any information you want to* using PAT-Facebook. For instance, if you're getting sexually aggressive hate mail such as rape threats from people whose Facebook accounts you know or can track down, you can absolutely share this information with PAT-Facebook. In such situations, it is useful to share as many technical details and links as you have in order to provide the most thorough data trail for others to follow when they read your statement.
 
@@ -29,9 +31,9 @@ We wouldn't call information about peoples' experience with sexual violence "gos
 
 Yes, you can remain anonymous to other users. However, you can not remain anonymous *to Facebook*. Unless you change the default settings when you share your story, the software will never tell anyone who you are; this system never outs you.
 
-Nevertheless, please do keep in mind that even if you submit anonymously, details you share about your experiences could be used to identify you. Put your own safety first.
+Nevertheless, please do keep in mind that even if you share anonymously, details you share about your experiences could be used to identify you. Put your own safety first.
 
-To learn more about Predator Alert Tool for Facebook's privacy and identity-concealing options when you share your story, please read [the user manual section on "How to contribute information"](https://github.com/meitar/pat-facebook/wiki/User-Manual:Talk-About-It#how-to-contribute-information).
+To learn more about Predator Alert Tool for Facebook's privacy and identity-concealing options when you share your story, please read the [User Manual:Decide Who Knows](./User-Manual:Decide-Who-Knows) page.
 
 ## Can I share my story if I don't have a Facebook account?
 
@@ -43,24 +45,24 @@ No. You must have a Facebook account to share a story. However, you do not need 
 
 Maybe. It depends on the [settings](https://github.com/meitar/pat-facebook/wiki/User-Manual:Decide-Who-Knows) the person who wrote the story chose to use.
 
-## Can I submit information about myself?
+## Can I share information about myself?
 
 Yes! You can share information about any person who has a Facebook page, *including yourself.* Some reasons you might want to submit a statement about yourself:
 
-* Because you want to take responsibility for a situation in which you violated somebody else's boundaries. This kind of openness can be a great asset to conversations about sexual violence in your community. 
-* Because you were involved in a situation in which you think you *may* have violated someone's boundaries but you're not sure and want feedback from others in your social network. Include as many or as few details as you feel comfortable sharing about the experience. 
-* Because you sometimes have trouble communicating about consent or intuiting boundaries. Perhaps you have a history of trauma, a disability, a mental health issue, or something about your upbringing that makes understanding other peoples' boundaries especially challenging, and you want people in your social network to be aware of this when interacting with you. 
-* Because you feel you've been misrepresented in another statement and want to tell your side of the story. 
+* You want to take responsibility for a situation in which you violated somebody else's boundaries. This kind of openness can be a great asset to conversations about sexual violence in your community. 
+* You were involved in a situation in which you think you *may* have violated someone's boundaries but you're not sure and want feedback from others in your social network. Include as many or as few details as you feel comfortable sharing about the experience. 
+* You sometimes have trouble communicating about consent or intuiting boundaries. Perhaps you have a history of trauma, a disability, a mental health issue, or something about your upbringing that makes understanding other peoples' boundaries especially challenging, and you want people in your social network to be aware of this when interacting with you. 
+* You feel you've been misrepresented in another statement and want to tell your side of the story. 
 
-We know it can be tempting to want to "set the record straight" but please keep in mind that the purpose of PAT-Facebook is to *help survivors*. When submitting information about yourself, try to focus on information about you that you think will be helpful to survivors of sexual violence in your community. 
+We know it can be tempting to want to "set the record straight," but please keep in mind that the purpose of PAT-Facebook is to *help survivors*. When submitting a statement about yourself, try to focus on information about you that you think will be helpful to survivors of sexual violence in your community. 
 
 ## Can I remove information about myself from the database?
 
 No. It is not possible to remove or edit a statement once it has been submitted to the database. There are several reasons for this. 
 
 1. The majority of requests for the removal of information come from people who believe they have been misrepresented. We do not consider this sufficient justification for censoring the voices of survivors. We want users to feel confident that if they choose to share their stories, their words will not be silenced.
-2. It is not possible to remove information from the Internet. Facebook and other social networking sites often encourage a false sense of security about how much control users have over the data they share. We want to be transparent with users that any personal information they choose to post on PAT-FB has the potential to exist online indefinitely. 
-3. It is our experience that anti-violence tools such as this one often receive a great deal of malicious spam from people who are unsupportive of survivors' right to speak about their experiences. [When "griefers" choose to cyberbully survivors in this way, we want their actions to remain on record](http://maybemaimed.com/2012/12/21/tracking-rape-cultures-social-license-to-operate-online/), because the most effective response to bullying is to expose it to public view.
+2. It is not possible to remove information from the Internet. Facebook and other social networking sites often encourage a false sense of security about how much control users have over the data they share. We want to be transparent with users that any personal information they choose to post on PAT-FB has the potential to exist online indefinitely.
+3. It is our experience that anti-violence tools such as this one often receive a great deal of malicious spam from people who are unsupportive of survivors' right to speak about their experiences. [When "griefers" choose to cyber-bully survivors in this way, we want their actions to remain on record](http://maybemaimed.com/2012/12/21/tracking-rape-cultures-social-license-to-operate-online/), because the most effective response to bullying is to expose it to public view.
 
 However, if you need to include more details, clarifications, updates, or changes to information you have previously shared, you will be able to *add* information to any statement you have submitted.
 
@@ -68,7 +70,7 @@ However, if you need to include more details, clarifications, updates, or change
 
 If you [remove the app from your Facebook account](https://www.facebook.com/help/www/204306713029340/), basically nothing changes. No information you shared with PAT-Facebook is removed. Other people can still see statements you shared with them, and they will still be able to share information about you.
 
-What *will* change is that PAT-Facebook will no longer be able to send you any notifications. However, if you simply want PAT-Facebook not to send you notifications, you can disable Facebook notifications from the [PAT-Facebook preferences page](TK-LINK).
+What *will* change is that PAT-Facebook will no longer be able to send you any notifications. If you simply want PAT-Facebook not to send you notifications, you can disable Facebook notifications from the [PAT-Facebook preferences page](TK-LINK).
 
 ## What data does PAT-Facebook keep about me when I connect the app to my Facebook profile?
 
@@ -92,7 +94,7 @@ No. There is no approval or vetting process, whether algorithmic or human. Any a
 
 ## What can I do if *I've* been falsely accused?
 
-You can talk about it publicly, perhaps by addressing the situation on your Facebook wall or submitting information about yourself to PAT-Facebook. The solution to "bad speech" is not censorship but more speech. We suggest you use your words.
+You can talk about it publicly, perhaps by addressing the situation on your Facebook wall or submitting a statement about yourself to PAT-Facebook. The solution to "bad speech" is not censorship but more speech. We suggest you use your words.
 
 ## But what about legal consequences? I could go to jail!
 

@@ -8,6 +8,8 @@ When reading a statement shared by others, PAT-FB only remarks that "Someone els
 
 If you choose "Share my identity," PAT-FB will display your name and a link to your Facebook profile when a reader asks for the identity of a statement's author.
 
+When you are submitting a statement about yourself, this is the only available option.
+
 ### Keep my identity hidden
 
 This is the default setting.
@@ -37,6 +39,8 @@ This is the default setting.
 ### Only other people who have shared
 
 Statements shared with "only other people who have shared" are visible to anyone who has also shared information about the person you shared information about. These people may or may not be your friends. Since you are also able to share information about *yourself*, using this setting may also make your statement visible to the person you're sharing information about.
+
+By way of example, if you are sharing information about Bob, and another person named Alice has already shared information about Bob, your statement will be visible to Alice regardless of whether you and Alice are friends. However, whether your statement will be visible to Bob depends on Bob's behavior. To view your statement, Bob must first submit a statement about himself using the same visibility setting, so that *you* can see Bob's statement about himself.
 
 ### Only friends who have shared
 
