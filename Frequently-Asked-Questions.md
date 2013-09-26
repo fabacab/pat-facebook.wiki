@@ -65,7 +65,7 @@ The ability to talk with other survivors about one's experience, and especially 
 
 No. There is no approval or vetting process. Any and all information shared with PAT-Facebook is accepted to the database.
 
-We do not believe that it is appropriate for an outside moderator, whether algorithmic or human, to make determinations about the veracity of other peoples' personal experiences. The purpose of PAT-Facebook is to give survivors a way to share information with each other that they might not feel comfortable sharing directly. Some of this information may be misrepresentative, exaggerated, or simply false.
+We do not believe that it is appropriate for an outside moderator, whether algorithmic or human, to make determinations about the veracity of other peoples' personal experiences. The purpose of PAT-Facebook is to give survivors a way to share information with each other. Some of this information may be misrepresentative, exaggerated, or simply false.
 
 We trust our users' critical faculties and their superior understanding of their own social contexts to determine for themselves what information is valuable to them and what information they find untrustworthy.
 
