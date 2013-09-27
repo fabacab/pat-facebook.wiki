@@ -6,7 +6,7 @@ From the app Dashboard, click on "Search." This will take you to PAT-Facebook's 
 
 ### Search for information about a Facebook user
 
-To search for information about a Facebook user, type the user's legal name, Facebook username, or Facebook user ID number into the "I want to know if there is any information about" field. Then click the "Search" button beneath it.
+To search for information about a Facebook user, type the user's legal name, Facebook username, or Facebook user ID number into the "Show me information about" field. Then click the "Search" button beneath it.
 
 PAT-Facebook recognizes three different types of input for this field:
 
