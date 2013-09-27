@@ -17,6 +17,4 @@ We've gotten lots of requests from people who want to help with PAT-Facebook but
 
 * Last but not least, you can support continued improvements to PAT-Facebook by materially supporting its primary developer, maymay. They do all of this for free and [they work (and live) on a donations-only basis](http://maybemaimed.com/cyberbusking/). Consider dropping a coin their digital hat or offering them a night on your physical couch.
 
-**Thank you *so much* to everyone who has contributed code, writing, interface design, testing, or conceptual feedback to the development of PAT-Facebook so far:** 
-
-Maymay * Rebecca Crane * Spiralred * Griffin Boyce * Calico Hatula *  Elizabeth Synclair * Evan Shiloh Adams * Amanda Englund * Jacinta Richards * Kori Beyer 
+**Thank you *so much* to everyone who has contributed code, writing, interface design, testing, or conceptual feedback to the development of PAT-Facebook so far.**
