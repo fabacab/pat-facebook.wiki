@@ -16,17 +16,17 @@ The first two are both displayed in a section of the app Dashboard called "Infor
 
 ## Information from within your network
 
-When you first log in to the Predator Alert Tool for Facebook, you're taken to the app Dashboard. Beneath the "Take action" buttons is the "Information from within your network" section. This section displays lists of statements made about people who you have some connection to.
+When you first log in to the Predator Alert Tool for Facebook, you're taken to the app Dashboard. Beneath the "Take action" buttons is the "Information from within your network" section. This section displays lists of statements linked to people who you have some connection to.
 
 ### Information about your Facebook friends
 
-The "Information about your Facebook friends" list displays any statements you can see about anyone on your Facebook friend list. If you share some information about one of your own Facebook friends, it will show up here. The list shows the current profile picture of the person about whom the statement was made, the statements short description, and the date the statement was shared with PAT-Facebook.
+The "Information about your Facebook friends" list displays any statements you can see linked to anyone on your Facebook friend list. If you share some information and link it to one of your own Facebook friends, it will show up here. The list shows the current profile picture of the person to whom the statement was linked, the statement's short description, and the date the statement was shared with PAT-Facebook.
 
 By occasionally logging in to PAT-Facebook to look at this list, read any new statements that appear, and encouraging your friends to talk with you about sexual violence, you can help prevent sexual abuse within your social network.
 
 ### Information on people you've shared about
 
-The "Information on people you've shared about" list displays any statements you can see about people who you have already shared some information about. If you've had a bad experience with someone and feel safe doing so, you could share that information with other survivors by contributing your story to PAT-Facebook. When another survivor shares their story about their experience with the same person, their statement appears on this list.
+The "Information on people you've shared about" list displays any statements you can see linked to people who you have already shared some information about. If you've had a bad experience with someone and feel safe doing so, you could share that information with other survivors by contributing your story to PAT-Facebook. When another survivor shares their story about their experience and links it to the same person's Facebook profile, their statement appears on this list.
 
 If you have not disabled the "Send me a Facebook notification whenever someone shares information about the same person I've shared about" preference option, you'll also get a Facebook notification whenever a new statement is added to this list.
 
@@ -50,4 +50,4 @@ Once installed in your device, the userscript continually scans the Facebook pag
 
 The userscript can only perform the same searches you can, which means it cannot show you any statements that you cannot find by searching for them yourself. Note also that you can be logged in to Facebook at the same time as you can be logged *out* of the Predator Alert Tool for Facebook app, and if this happens the userscript will only be able to show you statements that are shared publicly. If you notice this happening, simply load the Predator Alert Tool for Facebook app in a new tab. The browser tool will recognize it and log you back in to PAT-Facebook automatically.
 
-For more information about the browser tool, please read the [userscript README](https://github.com/meitar/pat-facebook/wiki/Predator-Alert-Tool-for-Facebook-userscript-README).
+For more information about the browser tool, please read the [userscript README](./Predator-Alert-Tool-for-Facebook-userscript-README).
