@@ -8,7 +8,7 @@ When reading a statement shared by others, PAT-FB only remarks that "Someone els
 
 If you choose "Share my identity," PAT-FB will display your name and a link to your Facebook profile when a reader asks for the identity of a statement's author.
 
-When you are submitting a statement about yourself, this is the only available option.
+When you are submitting a statement linked to yourself, this is the only available option.
 
 ### Keep my identity hidden
 
@@ -22,7 +22,7 @@ At this point, you can read as much of their Facebook profile as you have access
 
 When sharing some information with PAT-FB, you can choose who gets to see it.
 
-Only public statements are visible to everyone, but not all statements are public. This means there may be statements about people you've looked for information about that you can not see. Only statements you have permission to view show up in your Dashboard and search result lists.
+Only public statements are visible to everyone, but not all statements are public. This means there may be statements linked to people you've looked for information about that you can not see. Only statements you have permission to view show up in your Dashboard and search result lists.
 
 Statement visibility is independent from identity visibility; even if someone can see your statement, they still may not be able to learn that you are its author.
 
@@ -38,10 +38,10 @@ This is the default setting.
 
 ### Only other people who have shared
 
-Statements shared with "only other people who have shared" are visible to anyone who has also shared information about the person you shared information about. These people may or may not be your friends. Since you are also able to share information about *yourself*, using this setting may also make your statement visible to the person you're sharing information about.
+Statements shared with "only other people who have shared" are visible to anyone who has also shared information linked to the person you shared information about. These people may or may not be your friends. Since you are also able to share information linked to *yourself*, using this setting may also make your statement visible to the person you're sharing information about.
 
-By way of example, if you are sharing information about Bob, and another person named Alice has already shared information about Bob, your statement will be visible to Alice regardless of whether you and Alice are friends. However, whether your statement will be visible to Bob depends on Bob's behavior. To view your statement, Bob must first submit a statement about himself using the same visibility setting, so that *you* can see Bob's statement about himself.
+By way of example, if you share information that you link to Bob's profile, and another person named Alice has already shared information linked to Bob's profile, your statement will be visible to Alice regardless of whether you and Alice are friends. However, whether your statement will be visible to Bob depends on Bob's behavior. To view your statement, Bob must first submit a statement linked to himself using the same visibility setting, so that *you* can see Bob's statement, too.
 
 ### Only friends who have shared
 
-Statements shared with "only friends who have shared" are visible only to the subset of your friends who have also shared information about the same person.
+Statements shared with "only friends who have shared" are visible only to the subset of your friends who have also shared information linked to the same person.
