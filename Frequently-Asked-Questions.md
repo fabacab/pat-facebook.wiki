@@ -23,7 +23,7 @@ Before you [report a new issue with the Predator Alert Tool for Facebook (PAT-FB
     * [Can the person I'm sharing information about see what I post?](./Frequently-Asked-Questions#can-the-person-im-sharing-information-about-see-what-i-post)
     * [What data does PAT-Facebook keep about me when I connect the app to my Facebook profile?](./Frequently-Asked-Questions#what-data-does-pat-facebook-keep-about-me-when-i-connect-the-app-to-my-facebook-profile)
     * [How secure is my data, *really*?](./Frequently-Asked-Questions#how-secure-is-my-data-really)
-    * [This seems like a good idea, but how can I trust PAT-Facebook's maintainers won't abuse their access?](./Frequently-Asked-Questions#this-seems-like-a-good-idea-but-how-can-i-trust-PAT-Facebooks-maintainers-wont-abuse-their-access)
+    * [This seems like a good idea, but how can I trust PAT-Facebook's maintainers won't abuse their access?](./Frequently-Asked-Questions#this-seems-like-a-good-idea-but-how-can-i-trust-pat-facebooks-maintainers-wont-abuse-their-access)
 * [Concerns about misuse](./Frequently-Asked-Questions#concerns-about-misuse)
     * [Won't this tool just encourage the spread of gossip?](./Frequently-Asked-Questions#wont-this-tool-just-encourage-the-spread-of-gossip)
     * [What can I do if *I've* been falsely accused?](./Frequently-Asked-Questions#what-can-i-do-if-ive-been-falsely-accused)
