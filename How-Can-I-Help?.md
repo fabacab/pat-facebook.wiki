@@ -1,5 +1,3 @@
-## How to Help
-
 We've gotten lots of requests from people who want to help with PAT-Facebook but aren't sure how. Even if you don't code, there are *so* many things you can do to support and improve the tool and help prevent sexual violence in your communities. Here are a few:
 
 * The most important thing you can do is install and use the app. Like Facebook itself, the more people who are using PAT-Facebook, the better it works.
