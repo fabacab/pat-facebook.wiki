@@ -167,7 +167,7 @@ It's possible. Someone you share information about can see your statement if:
 
 Also, anyone who has access to your post could potentially take a screenshot (or copy and paste its text) and forward it to the person it is about.
     
-The best way to prevent your statement from being visible to somebody is to set the statement to remove the person from your friend list and make the statement visible to "friends only."
+The best way to prevent your statement from being visible to somebody is to remove the person from your friend list and make the statement visible to "friends only."
 
 If you do choose to share your statement with "other people who have shared," your statement will only be visible to the person it is about if they have also submitted a statement about themself. Self-reported statements can not be submitted anonymously, which means you will be able to see if they have done this. Keep in mind, however, that if the person submits a statement about themself *after* you have submitted yours, your statement will become visible to them.
 
