@@ -1,22 +1,22 @@
-This page explains how to contribute information to the Predator Alert Tool for Facebook about predatory or abusive behavior that has occurred within your social network.
+This page explains how to share information with the Predator Alert Tool for Facebook about predatory or abusive behavior that has occurred within your social network. You can share information about any person who has a Facebook profile, and you can share any information you want to using PAT-Facebook. If you have any concerns about sharing information with PAT-Facebook, please read [the Sharing section of the Frequently Asked Questions](./Frequently-Asked-Questions#sharing) page.
 
 ## How to contribute information
 
-The first screen you will see when you log into PAT-Facebook is the Dashboard. Almost every feature of PAT-Facebook can be accessed directly from the Dashboard. Clicking the "Share information" button in the middle of the page will take you to a form where you can write about your experience any Facebook user. You can reach this same form from anywhere else in the app by using the navigation bar at the bottom of your screen.
-
-### Select a user
-
-First, you'll need to select the user that you are sharing information about. You can search for users by their name, Facebook user ID, or vanity URL. The latter two can be particularly helpful if you are searching for a user who has a very common name. Find their user ID by copying the URL at the top of their profile page and plugging it into this site: [Find Your Facebook ID](http://findmyfacebookid.com/)
-
-The person you select will **not** be notified through any normal Facebook channel that you have mentioned them on PAT-Facebook. Only other users of PAT-Facebook will be able to see what you share. However, if the person you select is also using PAT-Facebook, your statement may appear on their Dashboard.
+The first screen you will see when you log into PAT-Facebook is the Dashboard. Clicking the "Share information" button in the middle of the page will take you to a form where you can write about your experiences and link them to any Facebook user. You can reach this same form from any other page in PAT-Facebook by using the navigation bar at the bottom of your screen.
 
 ### What happened?
 
-Use this field to talk about your experience with this person. It's also okay to provide information about bad experiences your friends have had with this person. Include any information you think might be helpful to other survivors.
+First, describe the experience you'd like to share with PAT-Facebook. It's also okay to provide information about bad experiences your friends have had. Include any information you think might be helpful to other survivors.
 
-You might describe the situation, including where and when it happened, specific things the person said to you, or whether anyone else was there. You can talk about your feelings in the moment or afterwards. Was this a one-time incident, something that happened multiple times, or an ongoing situation? It's okay if you don't remember everything exactly or you are not one hundred percent sure about what happened.
+You might describe the situation, including where and when it happened, specific things someone said to you, or whether anyone else was there. You can talk about your feelings in the moment or afterwards. Was this a one-time incident, something that happened multiple times, or an ongoing situation? It's okay if you don't remember everything exactly or you are not one hundred percent sure about what happened.
 
-Share as many or as few details as you feel comfortable with. Please do keep in mind that even if you choose to keep your identity private, details you share here could be used to identify you. Put your own safety first. 
+Share as many or as few details as you feel comfortable sharing. Please do keep in mind that even if you choose to keep your identity private, details you share here could be used to identify you. Put your own safety first.
+
+### Select a user
+
+Next, you'll need to select a Facebook user to link to the information you're sharing. You can search for users by their name, Facebook user ID, or vanity URL. The latter two can be particularly helpful if you are searching for a user who has a very common name. To learn more about how to search for a user, please read the [User Manual:Searching](./User-Manual:Searching) page.
+
+The person whose profile you link will **not** be notified through any normal Facebook channel that you have linked to their profile on PAT-Facebook. Only other users of PAT-Facebook will be able to see what you share. However, if the person you select is also using PAT-Facebook, your statement may be visible to them depending on the statement [visibility settings](./User-Manual:Talk-About-It#visibility-settings) you choose.
 
 ### Short description
 
@@ -24,7 +24,7 @@ Enter a few words or a brief sentence summarizing your statement. This will beco
 
 ## Visibility settings
 
-Before submitting your statement, indicate your visibility settings. You can control your visibility in two ways: 
+Before submitting your statement, indicate your visibility settings. You can control your visibility in two ways:
 
 1. You can decide who has access to view your statement.
 2. You can choose whether or not display your identity as the author.
