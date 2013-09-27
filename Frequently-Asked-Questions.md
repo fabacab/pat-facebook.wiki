@@ -23,7 +23,7 @@ Before you [report a new issue with the Predator Alert Tool for Facebook (PAT-FB
     * [Can the person I'm sharing information about see what I post?](./Frequently-Asked-Questions#can-the-person-im-sharing-information-about-see-what-i-post)
     * [What data does PAT-Facebook keep about me when I connect the app to my Facebook profile?](./Frequently-Asked-Questions#what-data-does-pat-facebook-keep-about-me-when-i-connect-the-app-to-my-facebook-profile)
     * [How secure is my data, *really*?](./Frequently-Asked-Questions#how-secure-is-my-data-really)
-    * [This seems like a good idea, but how can I trust you won't abuse your position?](./Frequently-Asked-Questions#this-seems-like-a-good-idea-but-how-can-i-trust-you-wont-abuse-your-position)
+    * [This seems like a good idea, but how can I trust PAT-Facebook's maintainers won't abuse their access?](./Frequently-Asked-Questions#this-seems-like-a-good-idea-but-how-can-i-trust-PAT-Facebooks-maintainers-wont-abuse-their-access)
 * [Concerns about misuse](./Frequently-Asked-Questions#concerns-about-misuse)
     * [Won't this tool just encourage the spread of gossip?](./Frequently-Asked-Questions#wont-this-tool-just-encourage-the-spread-of-gossip)
     * [What can I do if *I've* been falsely accused?](./Frequently-Asked-Questions#what-can-i-do-if-ive-been-falsely-accused)
@@ -37,9 +37,7 @@ Before you [report a new issue with the Predator Alert Tool for Facebook (PAT-FB
 
 ### What happens when I share information about somebody?
 
-Long story short: very little. Your statement is permanently saved in the PAT-Facebook database, but most of the people who can read your statement aren't even notified it exists unless they search for it or have opted-in to receive notifications for new information shared on the person you're sharing information about. Your story simply exists for others to find in the context of their own searches.
-
-Short story long: When you share information, your statement is permanently saved in the PAT-Facebook database, along with whatever visibility settings you selected for it. Depending on the settings you chose, a link to your statement may appear on the app Dashboards of some other PAT-Facebook users (such as people on your friend list, or other people who have shared information about the same person you did). It will also be possible for some people to find your statement in a search—but only people who your statement's visibility settings grants access.
+When you share information, your statement is permanently saved in the PAT-Facebook database, along with whatever visibility settings you selected for it. Depending on the settings you chose, a link to your statement may appear on the app Dashboards of some other PAT-Facebook users (such as people on your friend list, or other people who have shared information about the same person you did). It will also be possible for some people to find your statement in a search—but only people who your statement's visibility settings grants access.
 
 PAT-Facebook users who are not included by your statement's visibility setting will never even be shown that your statement exists. Some of the users who can see your statement may be running [the optional PAT-Facebook Alerts userscript](./Predator-Alert-Tool-for-Facebook-userscript-README). Any time the person your statement is about shows up in their Facebook feeds, a red box will appear around that person's name and profile picture.
 
@@ -181,25 +179,19 @@ PAT-Facebook records (that is, "writes down and remembers") your Facebook user I
 
 ### How secure is my data, *really*?
 
-PAT-Facebook currently runs and stores data on servers provided by [Heroku, Inc.](https://www.heroku.com/) We assume that [employees of that company](https://www.linkedin.com/company/heroku) can access the information you share with PAT-Facebook. These servers are, in turn, running on hardware provided by [Amazon, Inc.](https://www.amazon.com/) We therefore assume [employees of *that* company](https://www.linkedin.com/company/amazon) can also access the information you share with PAT-Facebook. Moreover, even though we don't share your statements with Facebook, we assume that [employees of Facebook](https://www.linkedin.com/company/facebook) may be able to make copies of information you share as you share it.
+Like many other web services, we enforce [HTTPS (that is, website encryption)](https://en.wikipedia.org/wiki/HTTP_Secure) on every request made to our servers. This means that the other people using the free Wi-Fi at the coffee shops you go to, for instance, cannot see information you share with PAT-Facebook. For those of you who are technical, [here are the complete results of SSL Labs' SSL Test performed against our servers](https://www.ssllabs.com/ssltest/analyze.html?d=serene-ravine-7926.herokuapp.com).
 
-Finally, PAT-Facebook's maintainer has access to all information shared with PAT-Facebook. Their name is [maymay](http://Cyberbusking.org/). They [don't work for anyone](https://www.linkedin.com/in/meitar).
+PAT-Facebook currently runs and stores data on servers provided by [Heroku, Inc.](https://www.heroku.com/) We assume that [employees of that company](https://www.linkedin.com/company/heroku) can access the information you share with PAT-Facebook. These servers are, in turn, running on hardware provided by [Amazon, Inc.](https://www.amazon.com/) We therefore assume [employees of that company](https://www.linkedin.com/company/amazon) can also access the information you share with PAT-Facebook. Moreover, even though we don't share your statements with Facebook, we assume that [employees of Facebook](https://www.linkedin.com/company/facebook) may be able to make copies of information you share as you share it. Finally, PAT-Facebook's maintainer has access to all information shared with PAT-Facebook. Their name is [maymay](http://Cyberbusking.org/). They [don't work for anyone](https://www.linkedin.com/in/meitar).
 
-If this sounds like a lot of people having access to your data, that's because it is. However, **this is how Web sites work.** Like, almost every last one of them. For instance, if you use GMail, you should be aware that Google employees can read all your email. Same deal with AOL, Hotmail, and so on. The employees of the companies whose services you use have access to the data you share with those services.
+If this sounds like a lot of people having access to your data, that's because it is. When making decisions about sharing personal information, you should be aware that this is how Web sites work. Like, almost every last one of them. For instance, if you use GMail, some Google employees can read all your email. Same deal with AOL, Hotmail, and so on. Employees of the companies whose services you use have access to the data you share with those services.
 
-Like many other web services, we enforce [HTTPS (that is, website encryption)](https://en.wikipedia.org/wiki/HTTP_Secure) on every request made to our servers. This means that the other people using the free Wi-Fi at the coffee shops you go to, for instance, *cannot* see information you share with PAT-Facebook. For those of you who are technical, [here are the complete results of SSL Labs' SSL Test performed against our servers](https://www.ssllabs.com/ssltest/analyze.html?d=serene-ravine-7926.herokuapp.com).
+### This seems like a good idea, but how can I trust PAT-Facebook's maintainers won't abuse their access?
 
-### This seems like a good idea, but how can I trust you won't abuse your position?
+Technically, you can't. That's also why we did everything we can to make sure you don't need to trust us; if you don't, you can choose someone else who you do trust. That's because **this software has been released into the public domain.** We put zero legal restrictions on what you can do with this software. Our goal is to lend as much technological power as we can to *your* efforts to resist a culture of sexual violence.
 
-Well, bluntly? You can't. But trust must start somewhere. And that's also why we did everything we can to make sure you don't need to trust *us*; you can choose someone else who you *do* trust.
+If you have the technological savvy to do so, you can [copy this software wholesale](https://github.com/meitar/pat-facebook/fork), [install it](./Setting-up-a-development-environment), and encourage your friends and community to use your installation instead of ours. If you don't have the technological savvy to do this yourself, ask your friendly neighborhood cypherpunk for help.
 
-If you have the technological savvy to do so, you can [copy this software wholesale](https://github.com/meitar/pat-facebook/fork), [install it yourself](./Setting-up-a-development-environment), and encourage your friends and community to use it instead of our installation. If you don't have the technological savvy to do this yourself, ask your friendly neighborhood cypherpunk for help.
-
-**This software has been released into the public domain.** We put zero legal restrictions on what you can do with this software. Our goal is to lend your efforts to resist a culture of systemic sexual violence as much technological power as we are able to provide.
-
-We don't need your trust to do the right thing. We just need a conscience. We made this thing because we found it hard to sleep at night knowing we *could* do this, but hadn't yet done it.
-
-Now, we have. And so can you.
+We don't need your trust to do the right thing. We just need a conscience. We made this thing because we found it hard to sleep at night knowing we *could* do this, but hadn't yet done it. Now, we have. And so can you.
 
 ## Concerns about misuse
 
@@ -217,7 +209,7 @@ There are no direct consequences to being tagged in a PAT-Facebook statement. If
 
 If someone has shared information through PAT-Facebook that you feel misrepresents you, try talking about it publicly, perhaps by addressing the situation on your Facebook wall or submitting a statement about yourself to PAT-Facebook. You could also ask your friends for emotional support or for help understanding why someone shared information about you that you believe is false. Treat misinformation about yourself that you see on PAT-Facebook the same way you would treat misinformation about yourself that you overheard at a party.
 
-People have probably talked about you before in ways that you did not like. What did you do then? The solution to speech you disagree with is not censorship but more speech. We suggest you use your words.
+People have probably talked about you before in ways that you did not like. What did you do then? The solution to speech you disagree with is not silencing but more speech. We suggest you use your words.
 
 ### But what about the legal consequences? I could go to jail!
 
@@ -233,15 +225,15 @@ However, most rapes go unreported and the majority of sexual boundary violations
 
 ### Could this tool be used for cyberbullying?
 
-Unfortunately, yes. The nature of abuse is such that any technology designed to prevent it will eventually be repurposed by abusers. As anyone who has worked in violence prevention knows, abuse mutates faster than the avian flu. There is no magic bullet, no technological or social solution that will permanently stop it. The best we can hope for is to keep building new tools as quickly as abusers can co-opt the old ones, and try to stay one step ahead. (This, by the way, is why violence prevention *needs more hackers*.)
+Unfortunately, yes. The nature of abuse is such that any technology designed to prevent it will eventually be repurposed by abusers. As anyone who has worked in violence prevention knows, abuse mutates faster than the avian flu. There is no magic bullet, no technological or social solution that will permanently stop it. The best we can hope for is to keep building new tools as quickly as abusers can co-opt the old ones, and try to stay one step ahead. (This, by the way, is why violence prevention needs more hackers.)
 
-That being said, PAT-Facebook has several built-in features that make it more difficult for cyberbullies to exploit.
+Bullying is not a problem that is solvable by writing a computer program. E-mail, telephones, a pen and paper, and even Facebook itself have all been used to bully people. While PAT-Facebook has the potential to be used by some people to harass, it also has the potential to do a great deal of good. That being said, PAT-Facebook has several built-in features that make it more difficult for cyberbullies to exploit.
 
 1. First, while bullies may be able to post malicious messages somewhat anonymously, there is no way to send any messages *privately*. Best practice for preventing bullying is to make sure the bully's behavior is seen by others. All PAT-Facebook posts have at least some degree of public visibility and most can be accessed by concerned friends, teachers, parents, and others.
-2. Second, one classic tactic cyberbullies use is posting harmful messages where their target can see them and then deleting those messages to remove the evidence. Posts submitted to PAT-Facebook cannot be removed, which creates a permanent data trail exposing bullies in the case that any bullying does occur.
-3. Finally, PAT-Facebook does not notify a user when a post is shared about them. In fact, users who want to opt in to push notifications about themselves must go to considerable trouble to do so. In short, if cyberbullies do make malicious posts about another user, that user does not have to see those posts or even know that they exist unless they choose to search for them.
 
-Bullying is not a problem that is solvable merely by writing a computer program. For example, email, telephones, a pen and paper, and even Facebook itself have all been used to bully people. If you believe PAT-Facebook should not be used because it has the potential to be used by some people to harass others, how do you justify your use of any of those more popular communication tools that are also used by some people to harass others?
+2. Second, one classic tactic cyberbullies use is posting harmful messages where their target can see them and then deleting those messages to remove the evidence. Posts submitted to PAT-Facebook cannot be removed, which creates a permanent data trail exposing bullies in the case that any bullying does occur.
+
+3. Finally, PAT-Facebook does not notify a user when a post is shared about them. In fact, users who want to opt in to push notifications about themselves must go to considerable trouble to do so. In short, if cyberbullies do make malicious posts about another user, that user does not have to see those posts or even know that they exist unless they choose to search for them.
 
 ### You know Facebook is just going to take this down, right?
 
@@ -249,7 +241,7 @@ Yeah, probably. That's one reason we've been writing such fantastic and comprehe
 
 We want people to know that information-sharing applications supporting survivors of sexual violence like this are possible, that they are technologically easy to implement, and that ***there's no good excuse for not building them into every social network on the Internet.***
 
-That's also why we *encourage* copying. There are no legal restrictions on what you are allowed to do with this software. We claim no ownership, copyright, or intellectual property rights to this program.
+That's also why we encourage copying. There are no legal restrictions on what you are allowed to do with this software. We claim no ownership, copyright, or intellectual property rights to this program.
 
 ### Aren't you concerned about being sued for libel?
 
