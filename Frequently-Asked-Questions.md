@@ -149,7 +149,7 @@ What *will* change is that PAT-Facebook will no longer be able to send you any n
 
 ### Who can see stories I share?
 
-That's up to you. You can choose to make the information you share public. You can also limit the visibility of the information youshare to your Facebook friends only, to other people who have shared information about the same person, or only to people on your Facebook friend list who have *also* shared information about the same person. For a detailed explanation of these options, please read the [User Manual:Decide Who Knows](./User-Manual:Decide-Who-Knows) page.
+That's up to you. You can choose to make the information you share public. You can also limit the visibility of the information you share to your Facebook friends only, to other people who have shared information about the same person, or only to people on your Facebook friend list who have *also* shared information about the same person. For a detailed explanation of these options, please read the [User Manual:Decide Who Knows](./User-Manual:Decide-Who-Knows) page.
 
 ### Can I see stories about myself?
 
