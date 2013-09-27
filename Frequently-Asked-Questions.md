@@ -165,7 +165,7 @@ It's possible. Someone you share information about can see your statement if:
  * You share your statement with "friends only" and you are Facebook friends with them.
  * You share your statement with "other people who have shared" about that person, and that person has submitted a statement about themself using this same visibility option.
 
-Also, anyone who has access to your post could potentially take a screenshot (or copy and paste the text it) and forward it to the person it is about.
+Also, anyone who has access to your post could potentially take a screenshot (or copy and paste its text) and forward it to the person it is about.
     
 The best way to prevent your statement from being visible to somebody is to set the statement to remove the person from your friend list and make the statement visible to "friends only."
 
