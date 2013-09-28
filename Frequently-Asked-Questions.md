@@ -73,7 +73,7 @@ Every technology has the potential to be used maliciously. By providing this too
 
 Where conflicts of interest arise, PAT-Facebook is grounded in an ethic of prioritizing the needs of the most vulnerable. This means we prioritize the needs of survivors over the needs of people who might be falsely accused. It also means that when there is a conflict of interest *between* survivors, we will prioritize the needs of youth over the needs of adults, the needs of private individuals over the needs of public figures, and the needs of survivors who currently lack any support over the needs of survivors who have established support systems. 
 
-Right now, although this tool's existence has the potential to do some harm, the *lack* of survivor support technologies like this one actually does a great deal more harm a great deal more often.
+Right now, although this tool has the potential to do some harm, more survivors are harmed more often by the *lack* of tools like this one than they are by this tool's existence.
 
 ## Sharing 
 
