@@ -40,6 +40,8 @@ It takes time, heart, and material resources to ensure that this software contin
 
 ## Change log
 
+* Version 0.1.2:
+    * Finalize public API URL.
 * Version 0.1.1:
     * Ignore oneself when scanning for users to search for information on PAT-FB server.
 * Version 0.1:
