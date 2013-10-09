@@ -2,6 +2,7 @@ We've gotten lots of requests from people who want to help with PAT-Facebook but
 
 * The most important thing you can do is [install and use the app](https://apps.facebook.com/predator-alert-tool/). Like Facebook itself, the more people who are using PAT-Facebook, the better it works.
     + Part of that means taking the conversation offline and into your communities. If you notice new statements shared with you, connect with people in supportive ways online **and offline**. Talk to your friends, and make yourself available to survivors by listening *and believing* them.
+    + We're coordinating a volunteer outreach effort to contact survivor support organizations and influential individuals letting them know this tool exists. You can help by taking the initiative to [contact some of these groups](http://piratepad.net/PAT-Facebook-Outreach) yourself.
 
 * If you *do* code, you can help us fix bugs and implement new features. Check out the [current issues list on Github](https://github.com/meitar/pat-facebook/issues?state=open). We're particularly stuck on [this tricky bug](https://github.com/meitar/pat-facebook/issues/3) that appears to log users out in the middle of their session.
     + You're also welcome to fork the project and [build your own Predator Alert Tool](https://github.com/meitar/pat-facebook/wiki/Frequently-Asked-Questions#this-seems-like-a-good-idea-but-how-can-i-trust-you-wont-abuse-your-position). All the code is public domain.
