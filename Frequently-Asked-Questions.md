@@ -241,7 +241,7 @@ Bullying is not a problem that is solvable by writing a computer program. E-mail
 
 Yeah, probably. That's one reason we've been writing such fantastic and comprehensive documentation. ;) PAT-Facebook is a good tool, but what's more important is that it's a *good idea*.
 
-We want people to know that information-sharing applications supporting survivors of sexual violence like this are possible, that they are technologically easy to implement, and that ***there's no good excuse for not building them into every social network on the Internet.***
+We want people to know that information-sharing applications supporting survivors of sexual violence like this are possible, that they are technologically easy to implement, and that ***[there's no good excuse for not building them into every social network on the Internet](http://maybemaimed.com/2013/10/09/no-good-excuse-for-not-building-sexual-violence-prevention-tools-into-every-social-network-on-the-internet/).***
 
 That's also why we encourage copying. There are no legal restrictions on what you are allowed to do with this software. We claim no ownership, copyright, or intellectual property rights to this program.
 
