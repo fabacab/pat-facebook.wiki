@@ -44,7 +44,7 @@ If you don't already know a person's Facebook user ID number, you should look fo
 
 #### Notes on searching for users
 
-When searching for users, PAT-Facebook tries its best to find a match even if the text you entered returned no results. It does this by [trying to guess a Facebook user's username based on your input](https://github.com/meitar/pat-facebook/commit/5db6f18f17badd8734fa7ae6f08229b037258709). If you are absolutely sure a profile exists that PAT-Facebook cannot find, please let us know by [filing a bug report](https://github.com/meitar/pat-facebook/#reporting-bugs-and-other-issues).
+When searching for users, PAT-Facebook tries its best to find a match even if the text you entered returned no results. It does this by [trying to guess a Facebook user's username based on your input](https://github.com/fabacab/pat-facebook/commit/5db6f18f17badd8734fa7ae6f08229b037258709). If you are absolutely sure a profile exists that PAT-Facebook cannot find, please let us know by [filing a bug report](https://github.com/fabacab/pat-facebook/#reporting-bugs-and-other-issues).
 
 ##### Disambiguating users in search results
 

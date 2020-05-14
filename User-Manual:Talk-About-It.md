@@ -29,8 +29,8 @@ Before submitting your statement, indicate your visibility settings. You can con
 1. You can decide who has access to view your statement.
 2. You can choose whether or not display your identity as the author.
 
-Once you have shared your statement, its visibility settings can not be changed. For a more detailed understanding of PAT-Facebook's visibility settings, see [User Manual:Decide Who Knows](https://github.com/meitar/pat-facebook/wiki/User-Manual:Decide-Who-Knows).
+Once you have shared your statement, its visibility settings can not be changed. For a more detailed understanding of PAT-Facebook's visibility settings, see [User Manual:Decide Who Knows](https://github.com/fabacab/pat-facebook/wiki/User-Manual:Decide-Who-Knows).
 
 ## Saving your statements
 
-Once you click "Share," your statement will be saved in the PAT-Facebook database. However, [Facebook has been known to arbitrarily delete content and apps without warning](http://socialfixer.com/blog/2013/09/12/beware-your-business-is-at-the-mercy-of-facebook-social-fixer-page-deleted-without-explanation/). If the information you've shared with PAT-FB is important to you, we recommend [downloading a copy of your statements to your computer](https://github.com/meitar/pat-facebook/wiki/User-Manual:Export) after you've shared it with your network.
+Once you click "Share," your statement will be saved in the PAT-Facebook database. However, [Facebook has been known to arbitrarily delete content and apps without warning](http://socialfixer.com/blog/2013/09/12/beware-your-business-is-at-the-mercy-of-facebook-social-fixer-page-deleted-without-explanation/). If the information you've shared with PAT-FB is important to you, we recommend [downloading a copy of your statements to your computer](https://github.com/fabacab/pat-facebook/wiki/User-Manual:Export) after you've shared it with your network.

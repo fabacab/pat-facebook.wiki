@@ -1,8 +1,8 @@
 Welcome to the Predator Alert Tool for Facebook wiki!
 
-* [About the Predator Alert Tool for Facebook](https://github.com/meitar/pat-facebook/blob/master/README.md#readme)
-* [Frequently Asked Questions](./Frequently-Asked-Questions)
-* [How can I help?](./How-to-help)
+* [About the Predator Alert Tool for Facebook](https://github.com/fabacab/pat-facebook/blob/master/README.md#readme)
+* [Frequently Asked Questions](./wiki/Frequently-Asked-Questions)
+* [How can I help?](./wiki/How-to-help)
 
 # User manual
 

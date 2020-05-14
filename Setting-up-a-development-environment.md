@@ -6,7 +6,7 @@
 ## Installing
 
 1. Put the source code in a Web-accessible directory:
-<pre>git clone https://github.com/meitar/pat-facebook.git
+<pre>git clone https://github.com/fabacab/pat-facebook.git
 cd pat-facebook
 git submodule update --init</pre>
 1. Register a new Facebook application by clicking "Create New App" at [your Facebook Developers app dashboard](https://developers.facebook.com/apps).

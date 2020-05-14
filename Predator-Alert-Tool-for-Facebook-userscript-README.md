@@ -23,12 +23,12 @@ Optionally, you can download and install the Predator Alet Tool for Facebook bro
 1. If you haven't yet done so, install a Userscript manager.
     1. If you use [Mozilla Firefox](http://getfirefox.com/), install [Greasemonkey](https://addons.mozilla.org/en-US/firefox/addon/greasemonkey/).
     1. If you use [Google Chrome](https://chrome.google.com/), install [Tampermonkey](https://chrome.google.com/webstore/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo).
-1. [Download the PAT-FB viewer by clicking here](https://github.com/meitar/pat-facebook/raw/master/predator-alert-tool-for-facebook.user.js).
+1. [Download the PAT-FB viewer by clicking here](https://github.com/fabacab/pat-facebook/raw/master/predator-alert-tool-for-facebook.user.js).
 1. Go back to [Facebook.com](https://www.facebook.com/). :)
 
 ## User manual, documentation, and frequently asked questions
 
-More help is available on [the Predator Alert Tool for Facebook's project wiki](https://github.com/meitar/pat-facebook/wiki). Please explore the wiki for answers to questions about this software.
+More help is available on [the Predator Alert Tool for Facebook's project wiki](https://github.com/fabacab/pat-facebook/wiki). Please explore the wiki for answers to questions about this software.
 
 ## Supporting this project
 

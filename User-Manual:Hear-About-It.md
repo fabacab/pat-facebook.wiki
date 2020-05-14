@@ -36,7 +36,7 @@ In this way, this list serves to facilitate a connection between survivors who h
 
 One of the "Take action" buttons on the app Dashboard is "Search." Clicking it takes you to the search page where you can search for any information about a given Facebook user. You can type a person's legal name, username, or Facebook user ID number. If PAT-Facebook finds more than one user with similar information, it will ask you to clarify who you're searching for.
 
-For more information about the search field, read the [user manual page about Searching](https://github.com/meitar/pat-facebook/wiki/User-Manual:Searching).
+For more information about the search field, read the [user manual page about Searching](https://github.com/fabacab/pat-facebook/wiki/User-Manual:Searching).
 
 Once you have chosen a person to search for, click the "Search" button. PAT-Facebook will show you any statements that you have access to. Click on a statement in the list to read the full statement. If no search results are found, PAT-Facebook will offer you a link to share some information about the person who you searched for.
 
